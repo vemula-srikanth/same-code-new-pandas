@@ -1,0 +1,564 @@
+{
+ "target": "p306",
+ "reference": {
+  "eligible": 295,
+  "ineligible": {
+   "fails_on_baseline": 36,
+   "nondeterministic": 15
+  },
+  "pass_baseline": 310,
+  "pass_target": 294,
+  "n": 346,
+  "classes": {
+   "error": 10,
+   "silently-different": 21,
+   "different-with-warning": 0,
+   "warning-only": 0,
+   "same": 264
+  },
+  "silent_share": 0.0712,
+  "silent_ci95": [
+   0.0441,
+   0.1017
+  ],
+  "silent_share_excl_resolution": 0.0339,
+  "silent_ci95_excl_resolution": [
+   0.0169,
+   0.0542
+  ],
+  "silent_tasks": [
+   "BigCodeBench/50",
+   "BigCodeBench/85",
+   "BigCodeBench/88",
+   "BigCodeBench/109",
+   "BigCodeBench/120",
+   "BigCodeBench/167",
+   "BigCodeBench/234",
+   "BigCodeBench/294",
+   "BigCodeBench/298",
+   "BigCodeBench/343",
+   "BigCodeBench/422",
+   "BigCodeBench/462",
+   "BigCodeBench/503",
+   "BigCodeBench/616",
+   "BigCodeBench/760",
+   "BigCodeBench/875",
+   "BigCodeBench/942",
+   "BigCodeBench/981",
+   "BigCodeBench/1022",
+   "BigCodeBench/1031",
+   "BigCodeBench/1046"
+  ],
+  "silent_undetected": [
+   "BigCodeBench/85",
+   "BigCodeBench/88",
+   "BigCodeBench/109",
+   "BigCodeBench/120",
+   "BigCodeBench/167",
+   "BigCodeBench/234",
+   "BigCodeBench/294",
+   "BigCodeBench/298",
+   "BigCodeBench/343",
+   "BigCodeBench/422",
+   "BigCodeBench/462",
+   "BigCodeBench/616",
+   "BigCodeBench/760",
+   "BigCodeBench/942",
+   "BigCodeBench/981",
+   "BigCodeBench/1022",
+   "BigCodeBench/1031",
+   "BigCodeBench/1046"
+  ],
+  "details": {
+   "BigCodeBench/50": "call 0 in test_case_1: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/85": "call 0 in test_correct_column_names: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/88": "call 0 in test_dataframe_structure: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/109": "call 0 in test_custom_items_and_locations: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/120": "call 0 in test_date_within_range: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/167": "call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/234": "call 0 in test_correct_data_handling: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/294": "call 0 in test_empty_dataframe: value_equal=False dtype_equal=False unit_only=False",
+   "BigCodeBench/298": "call 2 in test_normal_case: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/343": "call 0 in test_color_length: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/422": "call 6 in test_case_6: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/462": "call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/503": "call 0 in test_case_1: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/616": "call 0 in test_custom_penalty_cost: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/760": "call 0 in test_custom_parameters: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/875": "call 0 in test_all_none: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/942": "call 0 in test_case_1: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/981": "call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/1022": "call 3 in test_no_future_dates: value_equal=True dtype_equal=False unit_only=True",
+   "BigCodeBench/1031": "call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False",
+   "BigCodeBench/1046": "call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True"
+  }
+ },
+ "H1_met": true,
+ "models": {
+  "codestral22": {
+   "eligible": 111,
+   "ineligible": {
+    "fails_on_baseline": 227,
+    "nondeterministic": 7,
+    "screened": 1
+   },
+   "pass_baseline": 118,
+   "pass_target": 113,
+   "n": 346,
+   "classes": {
+    "error": 3,
+    "silently-different": 8,
+    "different-with-warning": 1,
+    "warning-only": 0,
+    "same": 99
+   },
+   "silent_share": 0.0721,
+   "silent_ci95": [
+    0.027,
+    0.1261
+   ],
+   "silent_share_excl_resolution": 0.0541,
+   "silent_ci95_excl_resolution": [
+    0.018,
+    0.0991
+   ],
+   "silent_tasks": [
+    "BigCodeBench/85",
+    "BigCodeBench/88",
+    "BigCodeBench/167",
+    "BigCodeBench/462",
+    "BigCodeBench/1022",
+    "BigCodeBench/1031",
+    "BigCodeBench/1046",
+    "BigCodeBench/1062"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/85",
+    "BigCodeBench/88",
+    "BigCodeBench/167",
+    "BigCodeBench/462",
+    "BigCodeBench/1022",
+    "BigCodeBench/1031",
+    "BigCodeBench/1046",
+    "BigCodeBench/1062"
+   ],
+   "details": {
+    "BigCodeBench/85": "call 0 in test_correct_column_names: value_equal=False dtype_equal=False unit_only=True",
+    "BigCodeBench/88": "call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True",
+    "BigCodeBench/167": "call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/462": "call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1022": "call 3 in test_no_future_dates: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1031": "call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1046": "call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1062": "call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False"
+   },
+   "silent_not_silent_for_reference": [
+    "BigCodeBench/1062"
+   ]
+  },
+  "dsc33": {
+   "eligible": 114,
+   "ineligible": {
+    "fails_on_baseline": 223,
+    "nondeterministic": 8,
+    "screened": 1
+   },
+   "pass_baseline": 122,
+   "pass_target": 117,
+   "n": 346,
+   "classes": {
+    "error": 2,
+    "silently-different": 5,
+    "different-with-warning": 0,
+    "warning-only": 0,
+    "same": 107
+   },
+   "silent_share": 0.0439,
+   "silent_ci95": [
+    0.0088,
+    0.0877
+   ],
+   "silent_share_excl_resolution": 0.0439,
+   "silent_ci95_excl_resolution": [
+    0.0088,
+    0.0877
+   ],
+   "silent_tasks": [
+    "BigCodeBench/88",
+    "BigCodeBench/167",
+    "BigCodeBench/591",
+    "BigCodeBench/875",
+    "BigCodeBench/1043"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/88",
+    "BigCodeBench/167",
+    "BigCodeBench/591",
+    "BigCodeBench/1043"
+   ],
+   "details": {
+    "BigCodeBench/88": "call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True",
+    "BigCodeBench/167": "call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/591": "call 0 in test_case_1: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/875": "call 0 in test_all_none: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1043": "call 1 in test_extra_categories: value_equal=False dtype_equal=True unit_only=False"
+   },
+   "silent_not_silent_for_reference": [
+    "BigCodeBench/591",
+    "BigCodeBench/1043"
+   ]
+  },
+  "llama8": {
+   "eligible": 75,
+   "ineligible": {
+    "fails_on_baseline": 268,
+    "nondeterministic": 2,
+    "screened": 1
+   },
+   "pass_baseline": 77,
+   "pass_target": 76,
+   "n": 346,
+   "classes": {
+    "error": 1,
+    "silently-different": 6,
+    "different-with-warning": 0,
+    "warning-only": 1,
+    "same": 67
+   },
+   "silent_share": 0.08,
+   "silent_ci95": [
+    0.0267,
+    0.1467
+   ],
+   "silent_share_excl_resolution": 0.08,
+   "silent_ci95_excl_resolution": [
+    0.0267,
+    0.1467
+   ],
+   "silent_tasks": [
+    "BigCodeBench/85",
+    "BigCodeBench/167",
+    "BigCodeBench/462",
+    "BigCodeBench/591",
+    "BigCodeBench/1031",
+    "BigCodeBench/1062"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/85",
+    "BigCodeBench/167",
+    "BigCodeBench/462",
+    "BigCodeBench/591",
+    "BigCodeBench/1031",
+    "BigCodeBench/1062"
+   ],
+   "details": {
+    "BigCodeBench/85": "call 0 in test_correct_column_names: value_equal=False dtype_equal=False unit_only=True",
+    "BigCodeBench/167": "call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/462": "call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/591": "call 0 in test_case_1: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1031": "call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1062": "call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False"
+   },
+   "silent_not_silent_for_reference": [
+    "BigCodeBench/591",
+    "BigCodeBench/1062"
+   ]
+  },
+  "phi4": {
+   "eligible": 115,
+   "ineligible": {
+    "fails_on_baseline": 223,
+    "nondeterministic": 7,
+    "screened": 1
+   },
+   "pass_baseline": 122,
+   "pass_target": 117,
+   "n": 346,
+   "classes": {
+    "error": 3,
+    "silently-different": 8,
+    "different-with-warning": 0,
+    "warning-only": 0,
+    "same": 104
+   },
+   "silent_share": 0.0696,
+   "silent_ci95": [
+    0.0261,
+    0.1217
+   ],
+   "silent_share_excl_resolution": 0.0522,
+   "silent_ci95_excl_resolution": [
+    0.0174,
+    0.0957
+   ],
+   "silent_tasks": [
+    "BigCodeBench/88",
+    "BigCodeBench/167",
+    "BigCodeBench/294",
+    "BigCodeBench/462",
+    "BigCodeBench/875",
+    "BigCodeBench/1022",
+    "BigCodeBench/1031",
+    "BigCodeBench/1046"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/88",
+    "BigCodeBench/167",
+    "BigCodeBench/294",
+    "BigCodeBench/462",
+    "BigCodeBench/1022",
+    "BigCodeBench/1031",
+    "BigCodeBench/1046"
+   ],
+   "details": {
+    "BigCodeBench/88": "call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True",
+    "BigCodeBench/167": "call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/294": "call 0 in test_empty_dataframe: value_equal=False dtype_equal=False unit_only=False",
+    "BigCodeBench/462": "call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/875": "call 0 in test_all_none: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1022": "call 3 in test_no_future_dates: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1031": "call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1046": "call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True"
+   },
+   "silent_not_silent_for_reference": []
+  },
+  "qc14": {
+   "eligible": 123,
+   "ineligible": {
+    "fails_on_baseline": 215,
+    "nondeterministic": 7,
+    "screened": 1
+   },
+   "pass_baseline": 130,
+   "pass_target": 126,
+   "n": 346,
+   "classes": {
+    "error": 3,
+    "silently-different": 6,
+    "different-with-warning": 0,
+    "warning-only": 0,
+    "same": 114
+   },
+   "silent_share": 0.0488,
+   "silent_ci95": [
+    0.0163,
+    0.0894
+   ],
+   "silent_share_excl_resolution": 0.0325,
+   "silent_ci95_excl_resolution": [
+    0.0081,
+    0.065
+   ],
+   "silent_tasks": [
+    "BigCodeBench/167",
+    "BigCodeBench/462",
+    "BigCodeBench/981",
+    "BigCodeBench/1031",
+    "BigCodeBench/1046",
+    "BigCodeBench/1062"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/167",
+    "BigCodeBench/462",
+    "BigCodeBench/981",
+    "BigCodeBench/1031",
+    "BigCodeBench/1046",
+    "BigCodeBench/1062"
+   ],
+   "details": {
+    "BigCodeBench/167": "call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/462": "call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/981": "call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1031": "call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1046": "call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1062": "call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False"
+   },
+   "silent_not_silent_for_reference": [
+    "BigCodeBench/1062"
+   ]
+  },
+  "qc32": {
+   "eligible": 123,
+   "ineligible": {
+    "fails_on_baseline": 216,
+    "nondeterministic": 6,
+    "screened": 1
+   },
+   "pass_baseline": 129,
+   "pass_target": 128,
+   "n": 346,
+   "classes": {
+    "error": 2,
+    "silently-different": 7,
+    "different-with-warning": 0,
+    "warning-only": 0,
+    "same": 114
+   },
+   "silent_share": 0.0569,
+   "silent_ci95": [
+    0.0244,
+    0.0976
+   ],
+   "silent_share_excl_resolution": 0.0407,
+   "silent_ci95_excl_resolution": [
+    0.0081,
+    0.0813
+   ],
+   "silent_tasks": [
+    "BigCodeBench/88",
+    "BigCodeBench/110",
+    "BigCodeBench/462",
+    "BigCodeBench/981",
+    "BigCodeBench/1043",
+    "BigCodeBench/1046",
+    "BigCodeBench/1062"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/88",
+    "BigCodeBench/110",
+    "BigCodeBench/462",
+    "BigCodeBench/981",
+    "BigCodeBench/1043",
+    "BigCodeBench/1046",
+    "BigCodeBench/1062"
+   ],
+   "details": {
+    "BigCodeBench/88": "call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True",
+    "BigCodeBench/110": "call 0 in test_date_conversion: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/462": "call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/981": "call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1043": "call 1 in test_extra_categories: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1046": "call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1062": "call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False"
+   },
+   "silent_not_silent_for_reference": [
+    "BigCodeBench/110",
+    "BigCodeBench/1043",
+    "BigCodeBench/1062"
+   ]
+  },
+  "qc7": {
+   "eligible": 102,
+   "ineligible": {
+    "fails_on_baseline": 239,
+    "nondeterministic": 4,
+    "screened": 1
+   },
+   "pass_baseline": 106,
+   "pass_target": 105,
+   "n": 346,
+   "classes": {
+    "error": 1,
+    "silently-different": 5,
+    "different-with-warning": 0,
+    "warning-only": 0,
+    "same": 96
+   },
+   "silent_share": 0.049,
+   "silent_ci95": [
+    0.0098,
+    0.098
+   ],
+   "silent_share_excl_resolution": 0.0392,
+   "silent_ci95_excl_resolution": [
+    0.0098,
+    0.0784
+   ],
+   "silent_tasks": [
+    "BigCodeBench/106",
+    "BigCodeBench/167",
+    "BigCodeBench/981",
+    "BigCodeBench/1031",
+    "BigCodeBench/1062"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/106",
+    "BigCodeBench/167",
+    "BigCodeBench/981",
+    "BigCodeBench/1031",
+    "BigCodeBench/1062"
+   ],
+   "details": {
+    "BigCodeBench/106": "call 2 in test_plot_labels: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/167": "call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/981": "call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True",
+    "BigCodeBench/1031": "call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/1062": "call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False"
+   },
+   "silent_not_silent_for_reference": [
+    "BigCodeBench/106",
+    "BigCodeBench/1062"
+   ]
+  },
+  "qwen3_14": {
+   "eligible": 117,
+   "ineligible": {
+    "fails_on_baseline": 223,
+    "nondeterministic": 5,
+    "screened": 1
+   },
+   "pass_baseline": 122,
+   "pass_target": 118,
+   "n": 346,
+   "classes": {
+    "error": 3,
+    "silently-different": 5,
+    "different-with-warning": 0,
+    "warning-only": 0,
+    "same": 109
+   },
+   "silent_share": 0.0427,
+   "silent_ci95": [
+    0.0085,
+    0.0769
+   ],
+   "silent_share_excl_resolution": 0.0342,
+   "silent_ci95_excl_resolution": [
+    0.0085,
+    0.0684
+   ],
+   "silent_tasks": [
+    "BigCodeBench/106",
+    "BigCodeBench/110",
+    "BigCodeBench/294",
+    "BigCodeBench/981",
+    "BigCodeBench/1046"
+   ],
+   "silent_undetected": [
+    "BigCodeBench/106",
+    "BigCodeBench/110",
+    "BigCodeBench/294",
+    "BigCodeBench/981",
+    "BigCodeBench/1046"
+   ],
+   "details": {
+    "BigCodeBench/106": "call 2 in test_plot_labels: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/110": "call 0 in test_date_conversion: value_equal=False dtype_equal=True unit_only=False",
+    "BigCodeBench/294": "call 0 in test_empty_dataframe: value_equal=False dtype_equal=False unit_only=False",
+    "BigCodeBench/981": "call 0 in test_multiple_series_names: value_equal=False dtype_equal=False unit_only=True",
+    "BigCodeBench/1046": "call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True"
+   },
+   "silent_not_silent_for_reference": [
+    "BigCodeBench/106",
+    "BigCodeBench/110"
+   ]
+  }
+ },
+ "pooled": {
+  "eligible_pairs": 880,
+  "silent_pairs": 50,
+  "silent_share": 0.0568,
+  "silent_ci95": [
+   0.0279,
+   0.0899
+  ],
+  "silent_share_excl_resolution": 0.0455,
+  "silent_ci95_excl_resolution": [
+   0.021,
+   0.0737
+  ],
+  "undetected_share_of_silent": 0.96
+ },
+ "H2_met": true,
+ "H3_reference_undetected_share": 0.8571
+}

@@ -1,0 +1,173 @@
+{
+ "by_cause": {
+  "repr_datetime": {
+   "kind": "representation",
+   "desc": "Representation only: datetime unit ns->us/s (DS-1000 'datetime resolution'); values equal, in some cases with text columns also turning into the new str dtype",
+   "reference": 11,
+   "models": 26,
+   "models_by": {
+    "codestral22": 5,
+    "dsc33": 1,
+    "llama8": 2,
+    "phi4": 3,
+    "qc14": 3,
+    "qc32": 5,
+    "qc7": 3,
+    "qwen3_14": 4
+   }
+  },
+  "vc_ties": {
+   "kind": "real",
+   "desc": "value_counts orders tied counts differently (new); bar order / x tick labels change",
+   "reference": 2,
+   "models": 10,
+   "models_by": {
+    "codestral22": 2,
+    "llama8": 2,
+    "phi4": 2,
+    "qc14": 2,
+    "qc32": 1,
+    "qc7": 1
+   }
+  },
+  "stack_zero": {
+   "kind": "real",
+   "desc": "Stacked bar plots place zero-height segments on top of the stack instead of at 0 (new)",
+   "reference": 3,
+   "models": 6,
+   "models_by": {
+    "codestral22": 1,
+    "dsc33": 1,
+    "llama8": 1,
+    "phi4": 1,
+    "qc14": 1,
+    "qc7": 1
+   }
+  },
+  "pie_ylabel": {
+   "kind": "real",
+   "desc": "Series.plot(kind='pie') no longer sets the y label to the series name (new)",
+   "reference": 1,
+   "models": 0,
+   "models_by": {}
+  },
+  "groupby_apply": {
+   "kind": "real",
+   "desc": "groupby().apply() drops the grouping column (DS-1000 cause)",
+   "reference": 1,
+   "models": 2,
+   "models_by": {
+    "phi4": 1,
+    "qwen3_14": 1
+   }
+  },
+  "str_missing": {
+   "kind": "real",
+   "desc": "Default str dtype: missing text becomes NaN instead of None/pd.NA (DS-1000 'default string dtype')",
+   "reference": 2,
+   "models": 1,
+   "models_by": {
+    "phi4": 1
+   }
+  },
+  "str_object_check": {
+   "kind": "real",
+   "desc": "Default str dtype: `dtype == 'object'` is now False, so the code takes another branch and fills a text column with numbers (DS-1000 'default string dtype')",
+   "reference": 0,
+   "models": 1,
+   "models_by": {
+    "dsc33": 1
+   }
+  },
+  "art_venv_path": {
+   "kind": "artefact",
+   "desc": "Artefact: the solution returns the pyplot module, whose repr contains the venv path",
+   "reference": 1,
+   "models": 1,
+   "models_by": {
+    "llama8": 1
+   }
+  },
+  "art_clock": {
+   "kind": "artefact",
+   "desc": "Artefact: output depends on the wall clock (datetime.now); the two determinism runs were too close in time to catch it",
+   "reference": 0,
+   "models": 1,
+   "models_by": {
+    "dsc33": 1
+   }
+  },
+  "art_set_order": {
+   "kind": "artefact",
+   "desc": "Artefact: order of a Python set of strings differs between replays; not reproduced outside the harness (identical order on 2.3.3 and 3.0.6)",
+   "reference": 0,
+   "models": 2,
+   "models_by": {
+    "dsc33": 1,
+    "qc32": 1
+   }
+  }
+ },
+ "posthoc": {
+  "reference": {
+   "silent_as_scored": {
+    "k": 21,
+    "n": 295,
+    "share": 0.0712,
+    "ci95": [
+     0.0441,
+     0.1017
+    ]
+   },
+   "silent_excluding_artefacts": {
+    "k": 20,
+    "n": 295,
+    "share": 0.0678,
+    "ci95": [
+     0.0407,
+     0.0983
+    ]
+   },
+   "value_changing_real_only": {
+    "k": 9,
+    "n": 295,
+    "share": 0.0305,
+    "ci95": [
+     0.0136,
+     0.0508
+    ]
+   },
+   "real_undetected": 8
+  },
+  "models_pooled": {
+   "silent_as_scored": {
+    "k": 50,
+    "n": 880,
+    "share": 0.0568,
+    "ci95": [
+     0.0279,
+     0.0899
+    ]
+   },
+   "silent_excluding_artefacts": {
+    "k": 46,
+    "n": 880,
+    "share": 0.0523,
+    "ci95": [
+     0.024,
+     0.0844
+    ]
+   },
+   "value_changing_real_only": {
+    "k": 20,
+    "n": 880,
+    "share": 0.0227,
+    "ci95": [
+     0.0045,
+     0.0469
+    ]
+   },
+   "real_undetected": 18
+  }
+ }
+}

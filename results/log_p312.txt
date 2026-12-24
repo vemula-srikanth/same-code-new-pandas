@@ -1,0 +1,7 @@
+p312: 0/291 tasks, 1s
+p312: 50/291 tasks, 32s
+p312: 100/291 tasks, 61s
+p312: 150/291 tasks, 91s
+p312: 200/291 tasks, 120s
+p312: 250/291 tasks, 151s
+p312: done 291 tasks in 176s

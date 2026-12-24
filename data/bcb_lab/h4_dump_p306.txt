@@ -1,0 +1,1330 @@
+===== ref BigCodeBench/50 | call 0 in test_case_1: value_equal=True dtype_equal=False unit_only=True | undetected=False
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 2) dtypes={'Timezone': dtype('O'), 'Datetime': dtype('<M8[ns]')}
+           Timezone            Datetime
+0  America/New_York 1982-08-12 14:27:32
+1     Europe/London 1982-08-12 19:27:32
+2     Asia/Shanghai 1982-08-13 02:27:32
+3        Asia/Tokyo 1982-08-13 03:27:32
+4  Australia/Sydney 1982-08-13 04:27:32
+---
+Axes: <Axes: title={'center': 'Datetime = f(Timezone)'}, xlabel='Timezone', ylabel='Datetime'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 2) dtypes={'Timezone': <StringDtype(storage='python', na_value=nan)>, 'Datetime': dtype('<M8[us]')}
+           Timezone            Datetime
+0  America/New_York 1982-08-12 14:27:32
+1     Europe/London 1982-08-12 19:27:32
+2     Asia/Shanghai 1982-08-13 02:27:32
+3        Asia/Tokyo 1982-08-13 03:27:32
+4  Australia/Sydney 1982-08-13 04:27:32
+---
+Axes: <Axes: title={'center': 'Datetime = f(Timezone)'}, xlabel='Timezone', ylabel='Datetime'>
+)
+===== ref BigCodeBench/85 | call 0 in test_correct_column_names: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 4) dtypes={'Date': dtype('<M8[ns]'), 'Temperature': dtype('float64'), 'Humidity': dtype('float64'), 'Wind Speed': dtype('float64')}
+        Date  Temperature   Humidity  Wind Speed
+0 2021-01-01     8.727006  96.057145   14.639879
+1 2021-01-02    19.932924  32.481491    3.119890
+2 2021-01-03    -7.095819  89.294092   12.022300
+3 2021-01-04    25.403629  21.646760   19.398197
+4 2021-01-05    31.622132  36.987129    3.636499
+---
+Axes: <Axes: title={'center': 'Generated Weather Data'}, xlabel='Date'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 4) dtypes={'Date': dtype('<M8[us]'), 'Temperature': dtype('float64'), 'Humidity': dtype('float64'), 'Wind Speed': dtype('float64')}
+        Date  Temperature   Humidity  Wind Speed
+0 2021-01-01     8.727006  96.057145   14.639879
+1 2021-01-02    19.932924  32.481491    3.119890
+2 2021-01-03    -7.095819  89.294092   12.022300
+3 2021-01-04    25.403629  21.646760   19.398197
+4 2021-01-05    31.622132  36.987129    3.636499
+---
+Axes: <Axes: title={'center': 'Generated Weather Data'}, xlabel='Date'>
+)
+===== ref BigCodeBench/88 | call 0 in test_dataframe_structure: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[ns]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: xlabel='Date', ylabel='Sales'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[us]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: xlabel='Date', ylabel='Sales'>
+)
+===== ref BigCodeBench/109 | call 0 in test_custom_items_and_locations: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Item Distribution by Location'}, xlabel='Location', ylabel='Count'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Item Distribution by Location'}, xlabel='Location', ylabel='Count'>
+===== ref BigCodeBench/120 | call 0 in test_date_within_range: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+Series shape=(4,) dtypes=datetime64[ns]
+0   2020-01-01
+1   2020-01-01
+2   2020-01-03
+3   2020-01-02
+dtype: datetime64[ns]
+--- target (p306):
+Series shape=(4,) dtypes=datetime64[us]
+0   2020-01-01
+1   2020-01-01
+2   2020-01-03
+3   2020-01-02
+dtype: datetime64[us]
+===== ref BigCodeBench/167 | call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: >
+)
+--- target (p306):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: >
+)
+===== ref BigCodeBench/234 | call 0 in test_correct_data_handling: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+str: '<no pickle: EOFError>'
+--- target (p306):
+str: '<no pickle: EOFError>'
+===== ref BigCodeBench/294 | call 0 in test_empty_dataframe: value_equal=False dtype_equal=False unit_only=False | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(0, 3) dtypes={'id': dtype('O'), 'age': dtype('O'), 'income': dtype('O')}
+Empty DataFrame
+Columns: [id, age, income]
+Index: []
+--- target (p306):
+DataFrame shape=(0, 2) dtypes={'age': dtype('O'), 'income': dtype('O')}
+Empty DataFrame
+Columns: [age, income]
+Index: []
+===== ref BigCodeBench/298 | call 2 in test_normal_case: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(2, 4) dtypes={'Date': dtype('<M8[ns]'), 0: dtype('int64'), 1: dtype('int64'), 2: dtype('int64')}
+        Date  0  1  2
+0 2021-01-01  1  1  1
+1 2021-01-02 -1 -1 -1
+--- target (p306):
+DataFrame shape=(2, 4) dtypes={'Date': dtype('<M8[us]'), 0: dtype('int64'), 1: dtype('int64'), 2: dtype('int64')}
+        Date  0  1  2
+0 2021-01-01  1  1  1
+1 2021-01-02 -1 -1 -1
+===== ref BigCodeBench/343 | call 0 in test_color_length: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: ylabel='count'>
+--- target (p306):
+Axes: <Axes: >
+===== ref BigCodeBench/422 | call 6 in test_case_6: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(4, 1) dtypes={'a': dtype('O')}
+      a
+0  <NA>
+1   2.3
+3   4.5
+4   5.5
+---
+DataFrame shape=(1, 1) dtypes={'a': dtype('O')}
+     a
+2  3.4
+---
+Series shape=(4,) dtypes=object
+0     one
+1     two
+3    four
+4    five
+Name: b, dtype: object
+---
+Series shape=(1,) dtypes=object
+2    <NA>
+Name: b, dtype: object
+)
+--- target (p306):
+tuple(
+DataFrame shape=(4, 1) dtypes={'a': dtype('O')}
+      a
+0  <NA>
+1   2.3
+3   4.5
+4   5.5
+---
+DataFrame shape=(1, 1) dtypes={'a': dtype('O')}
+     a
+2  3.4
+---
+Series shape=(4,) dtypes=str
+0     one
+1     two
+3    four
+4    five
+Name: b, dtype: str
+---
+Series shape=(1,) dtypes=str
+2    NaN
+Name: b, dtype: str
+)
+===== ref BigCodeBench/462 | call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': dtype('O'), 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': <StringDtype(storage='python', na_value=nan)>, 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category'>
+)
+===== ref BigCodeBench/503 | call 0 in test_case_1: value_equal=True dtype_equal=False unit_only=True | undetected=False
+--- baseline (2.3.3):
+DataFrame shape=(7, 5) dtypes={'AAPL': dtype('float64'), 'GOOGL': dtype('float64'), 'MSFT': dtype('float64'), 'AMZN': dtype('float64'), 'FB': dtype('float64')}
+                 AAPL      GOOGL       MSFT       AMZN         FB
+2026-12-18  37.454012  95.071431  73.199394  59.865848  15.601864
+2026-12-19  15.599452   5.808361  86.617615  60.111501  70.807258
+2026-12-20   2.058449  96.990985  83.244264  21.233911  18.182497
+2026-12-21  18.340451  30.424224  52.475643  43.194502  29.122914
+2026-12-22  61.185289  13.949386  29.214465  36.636184  45.606998
+2026-12-23  78.517596  19.967378  51.423444  59.241457   4.645041
+2026-12-24  60.754485  17.052412   6.505159  94.888554  96.563203
+--- target (p306):
+DataFrame shape=(7, 5) dtypes={'AAPL': dtype('float64'), 'GOOGL': dtype('float64'), 'MSFT': dtype('float64'), 'AMZN': dtype('float64'), 'FB': dtype('float64')}
+                 AAPL      GOOGL       MSFT       AMZN         FB
+2026-12-18  37.454012  95.071431  73.199394  59.865848  15.601864
+2026-12-19  15.599452   5.808361  86.617615  60.111501  70.807258
+2026-12-20   2.058449  96.990985  83.244264  21.233911  18.182497
+2026-12-21  18.340451  30.424224  52.475643  43.194502  29.122914
+2026-12-22  61.185289  13.949386  29.214465  36.636184  45.606998
+2026-12-23  78.517596  19.967378  51.423444  59.241457   4.645041
+2026-12-24  60.754485  17.052412   6.505159  94.888554  96.563203
+===== ref BigCodeBench/616 | call 0 in test_custom_penalty_cost: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 3) dtypes={'Team': dtype('O'), 'Goals': dtype('int64'), 'Penalty Cost': dtype('int64')}
+     Team  Goals  Penalty Cost
+0  Team A      5             0
+1  Team B      0          1000
+2  Team C      1           500
+3  Team D      1             0
+4  Team E      5             0
+---
+Axes: <Axes: xlabel='Team', ylabel='Results'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 3) dtypes={'Team': <StringDtype(storage='python', na_value=nan)>, 'Goals': dtype('int64'), 'Penalty Cost': dtype('int64')}
+     Team  Goals  Penalty Cost
+0  Team A      5             0
+1  Team B      0          1000
+2  Team C      1           500
+3  Team D      1             0
+4  Team E      5             0
+---
+Axes: <Axes: xlabel='Team', ylabel='Results'>
+)
+===== ref BigCodeBench/760 | call 0 in test_custom_parameters: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(100, 4) dtypes={'ID': dtype('int64'), 'Name': dtype('O'), 'Date of Birth': dtype('<M8[ns]'), 'Email': dtype('O')}
+     ID     Name Date of Birth                 Email
+0     1    Brown    1994-09-10    brown1994@test.com
+1     2    Smith    1990-02-13    smith1990@test.com
+2     3    Jones    1991-03-21    jones1991@test.com
+3     4    Gómez    1994-12-11    gómez1994@test.com
+..  ...      ...           ...                   ...
+96   97    Smith    1992-06-18    smith1992@test.com
+97   98  Sopetón    1990-06-20  sopetón1990@test.com
+98   99   Méndez    1995-01-05   méndez1995@test.com
+99  100    Pérez    1992-05-04    pérez1992@test.com
+
+[100 rows x 4 columns]
+--- target (p306):
+DataFrame shape=(100, 4) dtypes={'ID': dtype('int64'), 'Name': <StringDtype(storage='python', na_value=nan)>, 'Date of Birth': dtype('<M8[us]'), 'Email': <StringDtype(storage='python', na_value=nan)>}
+     ID     Name Date of Birth                 Email
+0     1    Brown    1994-09-10    brown1994@test.com
+1     2    Smith    1990-02-13    smith1990@test.com
+2     3    Jones    1991-03-21    jones1991@test.com
+3     4    Gómez    1994-12-11    gómez1994@test.com
+..  ...      ...           ...                   ...
+96   97    Smith    1992-06-18    smith1992@test.com
+97   98  Sopetón    1990-06-20  sopetón1990@test.com
+98   99   Méndez    1995-01-05   méndez1995@test.com
+99  100    Pérez    1992-05-04    pérez1992@test.com
+
+[100 rows x 4 columns]
+===== ref BigCodeBench/875 | call 0 in test_all_none: value_equal=False dtype_equal=True unit_only=False | undetected=False
+--- baseline (2.3.3):
+DataFrame shape=(2, 3) dtypes={'Name': dtype('O'), 'Age': dtype('float64'), 'Occupation': dtype('O')}
+   Name   Age Occupation
+0  John  25.0   Engineer
+1  None   NaN       None
+--- target (p306):
+DataFrame shape=(2, 3) dtypes={'Name': <StringDtype(storage='python', na_value=nan)>, 'Age': dtype('float64'), 'Occupation': <StringDtype(storage='python', na_value=nan)>}
+   Name   Age Occupation
+0  John  25.0   Engineer
+1   NaN   NaN        NaN
+===== ref BigCodeBench/942 | call 0 in test_case_1: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(65, 3) dtypes={'Date': dtype('<M8[ns]'), 'Category': dtype('O'), 'Sales': dtype('int64')}
+         Date        Category  Sales
+0  2016-01-08     Electronics    272
+1  2016-01-08         Fashion    147
+2  2016-01-08  Home & Kitchen    217
+3  2016-01-08      Automotive    292
+..        ...             ...    ...
+61 2017-01-13         Fashion    373
+62 2017-01-13  Home & Kitchen    435
+63 2017-01-13      Automotive    488
+64 2017-01-13          Sports    205
+
+[65 rows x 3 columns]
+---
+Axes: <Axes: title={'center': 'Category-wise Sales Trends'}, xlabel='Date'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(65, 3) dtypes={'Date': dtype('<M8[us]'), 'Category': <StringDtype(storage='python', na_value=nan)>, 'Sales': dtype('int64')}
+         Date        Category  Sales
+0  2016-01-08     Electronics    272
+1  2016-01-08         Fashion    147
+2  2016-01-08  Home & Kitchen    217
+3  2016-01-08      Automotive    292
+..        ...             ...    ...
+61 2017-01-13         Fashion    373
+62 2017-01-13  Home & Kitchen    435
+63 2017-01-13      Automotive    488
+64 2017-01-13          Sports    205
+
+[65 rows x 3 columns]
+---
+Axes: <Axes: title={'center': 'Category-wise Sales Trends'}, xlabel='Date'>
+)
+===== ref BigCodeBench/981 | call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+===== ref BigCodeBench/1022 | call 3 in test_no_future_dates: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(0, 2) dtypes={'Date': dtype('<M8[ns]'), 'Value': dtype('int64')}
+Empty DataFrame
+Columns: [Date, Value]
+Index: []
+--- target (p306):
+DataFrame shape=(0, 2) dtypes={'Date': dtype('<M8[us]'), 'Value': dtype('int64')}
+Empty DataFrame
+Columns: [Date, Value]
+Index: []
+===== ref BigCodeBench/1031 | call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Top 30 Frequencies of Random 3-Letter Strings'}, xlabel='String', ylabel='Frequency'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Top 30 Frequencies of Random 3-Letter Strings'}, xlabel='String', ylabel='Frequency'>
+===== ref BigCodeBench/1046 | call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(50, 2) dtypes={'Employee': dtype('O'), 'Date': dtype('<M8[ns]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+--- target (p306):
+DataFrame shape=(50, 2) dtypes={'Employee': <StringDtype(storage='python', na_value=nan)>, 'Date': dtype('<M8[us]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+===== codestral22 BigCodeBench/85 | call 0 in test_correct_column_names: value_equal=False dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 4) dtypes={'Date': dtype('<M8[ns]'), 'Temperature': dtype('float64'), 'Humidity': dtype('float64'), 'Wind Speed': dtype('float64')}
+        Date  Temperature   Humidity  Wind Speed
+0 2021-01-01     8.727006  32.479562    0.411690
+1 2021-01-02    37.535715  24.646689   19.398197
+2 2021-01-03    26.599697  89.294092   16.648853
+3 2021-01-04    19.932924  68.089201    4.246782
+4 2021-01-05    -2.199068  76.645806    3.636499
+---
+Axes: <Axes: title={'center': 'Simulated Weather Data'}, xlabel='Date', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 4) dtypes={'Date': dtype('<M8[us]'), 'Temperature': dtype('float64'), 'Humidity': dtype('float64'), 'Wind Speed': dtype('float64')}
+        Date  Temperature   Humidity  Wind Speed
+0 2021-01-01     8.727006  32.479562    0.411690
+1 2021-01-02    37.535715  24.646689   19.398197
+2 2021-01-03    26.599697  89.294092   16.648853
+3 2021-01-04    19.932924  68.089201    4.246782
+4 2021-01-05    -2.199068  76.645806    3.636499
+---
+Axes: <Axes: title={'center': 'Simulated Weather Data'}, xlabel='Date', ylabel='Value'>
+)
+===== codestral22 BigCodeBench/88 | call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[ns]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales over Time'}, xlabel='Date', ylabel='Sales'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[us]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales over Time'}, xlabel='Date', ylabel='Sales'>
+)
+===== codestral22 BigCodeBench/167 | call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: xlabel='Values', ylabel='Types'>
+)
+--- target (p306):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: xlabel='Values', ylabel='Types'>
+)
+===== codestral22 BigCodeBench/462 | call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': dtype('O'), 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': <StringDtype(storage='python', na_value=nan)>, 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+===== codestral22 BigCodeBench/1022 | call 3 in test_no_future_dates: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(0, 2) dtypes={'Date': dtype('<M8[ns]'), 'Value': dtype('int64')}
+Empty DataFrame
+Columns: [Date, Value]
+Index: []
+--- target (p306):
+DataFrame shape=(0, 2) dtypes={'Date': dtype('<M8[us]'), 'Value': dtype('int64')}
+Empty DataFrame
+Columns: [Date, Value]
+Index: []
+===== codestral22 BigCodeBench/1031 | call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Frequency of top 30 unique random 3-letter strings'}, xlabel='3-letter strings', ylabel='Frequency'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Frequency of top 30 unique random 3-letter strings'}, xlabel='3-letter strings', ylabel='Frequency'>
+===== codestral22 BigCodeBench/1046 | call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(50, 2) dtypes={'Employee': dtype('O'), 'Date': dtype('<M8[ns]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+--- target (p306):
+DataFrame shape=(50, 2) dtypes={'Employee': <StringDtype(storage='python', na_value=nan)>, 'Date': dtype('<M8[us]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+===== codestral22 BigCodeBench/1062 | call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Row Sums'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Row Sums'>
+===== dsc33 BigCodeBench/88 | call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[ns]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales Over Time'}, xlabel='Date', ylabel='Sales'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[us]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales Over Time'}, xlabel='Date', ylabel='Sales'>
+)
+===== dsc33 BigCodeBench/167 | call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Stacked Bar Chart'}, xlabel='Value', ylabel='Category'>
+)
+--- target (p306):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Stacked Bar Chart'}, xlabel='Value', ylabel='Category'>
+)
+===== dsc33 BigCodeBench/591 | call 0 in test_case_1: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+str: 'custom_data.csv'
+---
+Axes: <Axes: xlabel='Time', ylabel='Temperature'>
+)
+--- target (p306):
+tuple(
+str: 'custom_data.csv'
+---
+Axes: <Axes: xlabel='Time', ylabel='Temperature'>
+)
+===== dsc33 BigCodeBench/875 | call 0 in test_all_none: value_equal=False dtype_equal=True unit_only=False | undetected=False
+--- baseline (2.3.3):
+DataFrame shape=(2, 3) dtypes={'Name': dtype('O'), 'Age': dtype('float64'), 'Occupation': dtype('O')}
+   Name   Age Occupation
+0  John  25.0   Engineer
+1  None   NaN       None
+--- target (p306):
+DataFrame shape=(2, 3) dtypes={'Name': <StringDtype(storage='python', na_value=nan)>, 'Age': dtype('float64'), 'Occupation': <StringDtype(storage='python', na_value=nan)>}
+   Name   Age Occupation
+0  John  25.0   Engineer
+1   NaN   NaN        NaN
+===== dsc33 BigCodeBench/1043 | call 1 in test_extra_categories: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Distribution of Categories'}, xlabel='Categories', ylabel='Counts'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Distribution of Categories'}, xlabel='Categories', ylabel='Counts'>
+===== llama8 BigCodeBench/85 | call 0 in test_correct_column_names: value_equal=False dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 4) dtypes={'Date': dtype('<M8[ns]'), 'Temperature': dtype('float64'), 'Humidity': dtype('float64'), 'Wind Speed': dtype('float64')}
+        Date  Temperature   Humidity  Wind Speed
+0 2021-01-01     8.727006  32.479562    0.411690
+1 2021-01-02    37.535715  24.646689   19.398197
+2 2021-01-03    26.599697  89.294092   16.648853
+3 2021-01-04    19.932924  68.089201    4.246782
+4 2021-01-05    -2.199068  76.645806    3.636499
+---
+Axes: <Axes: title={'center': 'Weather Data'}, xlabel='Date', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 4) dtypes={'Date': dtype('<M8[us]'), 'Temperature': dtype('float64'), 'Humidity': dtype('float64'), 'Wind Speed': dtype('float64')}
+        Date  Temperature   Humidity  Wind Speed
+0 2021-01-01     8.727006  32.479562    0.411690
+1 2021-01-02    37.535715  24.646689   19.398197
+2 2021-01-03    26.599697  89.294092   16.648853
+3 2021-01-04    19.932924  68.089201    4.246782
+4 2021-01-05    -2.199068  76.645806    3.636499
+---
+Axes: <Axes: title={'center': 'Weather Data'}, xlabel='Date', ylabel='Value'>
+)
+===== llama8 BigCodeBench/167 | call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+Figure: <Figure size 1000x600 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Horizontal Stacked Bar Chart'}, xlabel='Values', ylabel='Categories'>
+)
+--- target (p306):
+tuple(
+Figure: <Figure size 1000x600 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Horizontal Stacked Bar Chart'}, xlabel='Values', ylabel='Categories'>
+)
+===== llama8 BigCodeBench/462 | call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': dtype('O'), 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': <StringDtype(storage='python', na_value=nan)>, 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+===== llama8 BigCodeBench/591 | call 0 in test_case_1: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+str: '<no pickle: EOFError>'
+--- target (p306):
+str: '<no pickle: EOFError>'
+===== llama8 BigCodeBench/1031 | call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Frequency of top 30 most common 3-letter strings'}, xlabel='3-letter strings', ylabel='Frequency'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Frequency of top 30 most common 3-letter strings'}, xlabel='3-letter strings', ylabel='Frequency'>
+===== llama8 BigCodeBench/1062 | call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Row Sums'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Row Sums'>
+===== phi4 BigCodeBench/88 | call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[ns]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales Over Time'}, xlabel='Date', ylabel='Sales'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[us]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales Over Time'}, xlabel='Date', ylabel='Sales'>
+)
+===== phi4 BigCodeBench/167 | call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Horizontal Stacked Bar Chart'}, xlabel='Values'>
+)
+--- target (p306):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Horizontal Stacked Bar Chart'}, xlabel='Values'>
+)
+===== phi4 BigCodeBench/294 | call 0 in test_empty_dataframe: value_equal=False dtype_equal=False unit_only=False | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(0, 3) dtypes={'id': dtype('O'), 'age': dtype('O'), 'income': dtype('O')}
+Empty DataFrame
+Columns: [id, age, income]
+Index: []
+--- target (p306):
+DataFrame shape=(0, 2) dtypes={'age': dtype('O'), 'income': dtype('O')}
+Empty DataFrame
+Columns: [age, income]
+Index: []
+===== phi4 BigCodeBench/462 | call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': dtype('O'), 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': <StringDtype(storage='python', na_value=nan)>, 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+===== phi4 BigCodeBench/875 | call 0 in test_all_none: value_equal=False dtype_equal=True unit_only=False | undetected=False
+--- baseline (2.3.3):
+DataFrame shape=(2, 3) dtypes={'Name': dtype('O'), 'Age': dtype('float64'), 'Occupation': dtype('O')}
+   Name   Age Occupation
+0  John  25.0   Engineer
+1  None   NaN       None
+--- target (p306):
+DataFrame shape=(2, 3) dtypes={'Name': <StringDtype(storage='python', na_value=nan)>, 'Age': dtype('float64'), 'Occupation': <StringDtype(storage='python', na_value=nan)>}
+   Name   Age Occupation
+0  John  25.0   Engineer
+1   NaN   NaN        NaN
+===== phi4 BigCodeBench/1022 | call 3 in test_no_future_dates: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(0, 2) dtypes={'Date': dtype('<M8[ns]'), 'Value': dtype('int64')}
+Empty DataFrame
+Columns: [Date, Value]
+Index: []
+--- target (p306):
+DataFrame shape=(0, 2) dtypes={'Date': dtype('<M8[us]'), 'Value': dtype('int64')}
+Empty DataFrame
+Columns: [Date, Value]
+Index: []
+===== phi4 BigCodeBench/1031 | call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Top 30 Most Frequent 3-Letter Strings'}, xlabel='3-Letter Strings', ylabel='Frequency'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Top 30 Most Frequent 3-Letter Strings'}, xlabel='3-Letter Strings', ylabel='Frequency'>
+===== phi4 BigCodeBench/1046 | call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(50, 2) dtypes={'Employee': dtype('O'), 'Date': dtype('<M8[ns]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+--- target (p306):
+DataFrame shape=(50, 2) dtypes={'Employee': <StringDtype(storage='python', na_value=nan)>, 'Date': dtype('<M8[us]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+===== qc14 BigCodeBench/167 | call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+Figure: <Figure size 1000x600 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Horizontal Stacked Bar Chart'}, xlabel='Values', ylabel='Categories'>
+)
+--- target (p306):
+tuple(
+Figure: <Figure size 1000x600 with 1 Axes>
+---
+Axes: <Axes: title={'center': 'Horizontal Stacked Bar Chart'}, xlabel='Values', ylabel='Categories'>
+)
+===== qc14 BigCodeBench/462 | call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': dtype('O'), 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': <StringDtype(storage='python', na_value=nan)>, 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+===== qc14 BigCodeBench/981 | call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+===== qc14 BigCodeBench/1031 | call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Top 30 Most Frequent 3-Letter Strings'}, xlabel='3-Letter String', ylabel='Frequency'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Top 30 Most Frequent 3-Letter Strings'}, xlabel='3-Letter String', ylabel='Frequency'>
+===== qc14 BigCodeBench/1046 | call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(50, 2) dtypes={'Employee': dtype('O'), 'Date': dtype('<M8[ns]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+--- target (p306):
+DataFrame shape=(50, 2) dtypes={'Employee': <StringDtype(storage='python', na_value=nan)>, 'Date': dtype('<M8[us]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+===== qc14 BigCodeBench/1062 | call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Sum of Row Elements'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Sum of Row Elements'>
+===== qc32 BigCodeBench/88 | call 0 in test_dataframe_structure: value_equal=False dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[ns]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales Over Time'}, xlabel='Date', ylabel='Sales'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(10, 2) dtypes={'Date': dtype('<M8[us]'), 'Sales': dtype('int64')}
+         Date  Sales
+0  2021-01-01    102
+1  2021-01-02    435
+2  2021-01-03    348
+3  2021-01-04    270
+..        ...    ...
+6  2021-01-07    188
+7  2021-01-08     20
+8  2021-01-09    102
+9  2021-01-10    121
+
+[10 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Sales Over Time'}, xlabel='Date', ylabel='Sales'>
+)
+===== qc32 BigCodeBench/110 | call 0 in test_date_conversion: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Daily Turnover'}, xlabel='Date', ylabel='Sales'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Daily Turnover'}, xlabel='Date', ylabel='Sales'>
+===== qc32 BigCodeBench/462 | call 11 in test_case_8: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': dtype('O'), 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(100, 2) dtypes={'Category': <StringDtype(storage='python', na_value=nan)>, 'Value': dtype('int64')}
+   Category  Value
+0         c     12
+1         e     15
+2         a     51
+3         b     27
+..      ...    ...
+96        e     57
+97        a      6
+98        c     81
+99        d     96
+
+[100 rows x 2 columns]
+---
+Axes: <Axes: title={'center': 'Category Counts'}, xlabel='Category', ylabel='Count'>
+)
+===== qc32 BigCodeBench/981 | call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+===== qc32 BigCodeBench/1043 | call 1 in test_extra_categories: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Category Distribution'}, xlabel='Categories', ylabel='Counts'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Category Distribution'}, xlabel='Categories', ylabel='Counts'>
+===== qc32 BigCodeBench/1046 | call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(50, 2) dtypes={'Employee': dtype('O'), 'Date': dtype('<M8[ns]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+--- target (p306):
+DataFrame shape=(50, 2) dtypes={'Employee': <StringDtype(storage='python', na_value=nan)>, 'Date': dtype('<M8[us]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+===== qc32 BigCodeBench/1062 | call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Row Sum'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Row Sum'>
+===== qc7 BigCodeBench/106 | call 2 in test_plot_labels: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+LinearRegression: LinearRegression()
+---
+ndarray dtype=float64 shape=(5,)
+array([ 7.97083936, 14.58118669, 25.99905933, 39.21975398, 45.22916064])
+---
+Axes: <Axes: title={'center': 'Value vs Date (Linear Regression Prediction)'}, xlabel='Date (ordinal)', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+LinearRegression: LinearRegression()
+---
+ndarray dtype=float64 shape=(5,)
+array([ 7.97083936, 14.58118669, 25.99905933, 39.21975398, 45.22916064])
+---
+Axes: <Axes: title={'center': 'Value vs Date (Linear Regression Prediction)'}, xlabel='Date (ordinal)', ylabel='Value'>
+)
+===== qc7 BigCodeBench/167 | call 2 in test_case_3: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: >
+)
+--- target (p306):
+tuple(
+Figure: <Figure size 640x480 with 1 Axes>
+---
+Axes: <Axes: >
+)
+===== qc7 BigCodeBench/981 | call 0 in test_multiple_series_names: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+===== qc7 BigCodeBench/1031 | call 0 in test_default_parameter: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Frequency of Top 30 Unique Random 3-Letter Strings'}, xlabel='3-Letter String', ylabel='Frequency'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Frequency of Top 30 Unique Random 3-Letter Strings'}, xlabel='3-Letter String', ylabel='Frequency'>
+===== qc7 BigCodeBench/1062 | call 0 in test_basic_functionality: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Sum of Row Elements'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Time Series of Row Sums'}, xlabel='Date', ylabel='Sum of Row Elements'>
+===== qwen3_14 BigCodeBench/106 | call 2 in test_plot_labels: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+tuple(
+LinearRegression: LinearRegression()
+---
+ndarray dtype=float64 shape=(5,)
+array([ 7.97083936, 14.58118669, 25.99905933, 39.21975398, 45.22916064])
+---
+Axes: <Axes: title={'center': 'Value vs Date (Linear Regression Prediction)'}, xlabel='Date (ordinal)', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+LinearRegression: LinearRegression()
+---
+ndarray dtype=float64 shape=(5,)
+array([ 7.97083936, 14.58118669, 25.99905933, 39.21975398, 45.22916064])
+---
+Axes: <Axes: title={'center': 'Value vs Date (Linear Regression Prediction)'}, xlabel='Date (ordinal)', ylabel='Value'>
+)
+===== qwen3_14 BigCodeBench/110 | call 0 in test_date_conversion: value_equal=False dtype_equal=True unit_only=False | undetected=True
+--- baseline (2.3.3):
+Axes: <Axes: title={'center': 'Daily Turnover'}, xlabel='Date', ylabel='Sales'>
+--- target (p306):
+Axes: <Axes: title={'center': 'Daily Turnover'}, xlabel='Date', ylabel='Sales'>
+===== qwen3_14 BigCodeBench/294 | call 0 in test_empty_dataframe: value_equal=False dtype_equal=False unit_only=False | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(0, 3) dtypes={'id': dtype('O'), 'age': dtype('O'), 'income': dtype('O')}
+Empty DataFrame
+Columns: [id, age, income]
+Index: []
+--- target (p306):
+DataFrame shape=(0, 2) dtypes={'age': dtype('O'), 'income': dtype('O')}
+Empty DataFrame
+Columns: [age, income]
+Index: []
+===== qwen3_14 BigCodeBench/981 | call 0 in test_multiple_series_names: value_equal=False dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+--- target (p306):
+tuple(
+DataFrame shape=(5, 3) dtypes={'series_1': dtype('int64'), 'series_2': dtype('int64'), 'series_3': dtype('int64')}
+            series_1  series_2  series_3
+2022-01-01        81        31        86
+2022-01-02        14        28        94
+2022-01-03         3        17        69
+2022-01-04        94        94        11
+2022-01-05        35        13        75
+---
+Axes: <Axes: title={'center': 'Random Time Series'}, xlabel='Date', ylabel='Value'>
+)
+===== qwen3_14 BigCodeBench/1046 | call 0 in test_correct_columns: value_equal=True dtype_equal=False unit_only=True | undetected=True
+--- baseline (2.3.3):
+DataFrame shape=(50, 2) dtypes={'Employee': dtype('O'), 'Date': dtype('<M8[ns]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+--- target (p306):
+DataFrame shape=(50, 2) dtypes={'Employee': <StringDtype(storage='python', na_value=nan)>, 'Date': dtype('<M8[us]')}
+   Employee       Date
+0      John 2023-01-01
+1      John 2023-01-02
+2      John 2023-01-03
+3      John 2023-01-04
+..      ...        ...
+46     Dave 2023-01-07
+47     Dave 2023-01-08
+48     Dave 2023-01-09
+49     Dave 2023-01-10
+
+[50 rows x 2 columns]
+END

@@ -1,0 +1,7 @@
+p306: 0/291 tasks, 1s
+p306: 50/291 tasks, 31s
+p306: 100/291 tasks, 62s
+p306: 150/291 tasks, 91s
+p306: 200/291 tasks, 121s
+p306: 250/291 tasks, 153s
+p306: done 291 tasks in 178s

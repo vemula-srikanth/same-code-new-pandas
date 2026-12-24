@@ -1,0 +1,123 @@
+{
+ "target": "p312",
+ "eligible_tasks": 266,
+ "eligible_cases": 450,
+ "excluded_cases": {
+  "baseline_not_ok": 47
+ },
+ "case_classes": {
+  "same": 376,
+  "warning-only": 17,
+  "error": 37,
+  "silently-different": 20
+ },
+ "task_classes": {
+  "same": 218,
+  "warning-only": 12,
+  "error": 23,
+  "silently-different": 13
+ },
+ "silent_task_share": 0.0489,
+ "silent_ci95": [
+  0.0177,
+  0.0879
+ ],
+ "n_origin_groups": 93,
+ "silent_tasks": [
+  34,
+  35,
+  67,
+  91,
+  92,
+  94,
+  160,
+  161,
+  166,
+  167,
+  194,
+  268,
+  278
+ ],
+ "silent_cases": [
+  [
+   34,
+   1
+  ],
+  [
+   35,
+   1
+  ],
+  [
+   35,
+   2
+  ],
+  [
+   67,
+   1
+  ],
+  [
+   67,
+   2
+  ],
+  [
+   91,
+   1
+  ],
+  [
+   92,
+   1
+  ],
+  [
+   94,
+   1
+  ],
+  [
+   160,
+   1
+  ],
+  [
+   160,
+   2
+  ],
+  [
+   161,
+   1
+  ],
+  [
+   161,
+   2
+  ],
+  [
+   166,
+   1
+  ],
+  [
+   166,
+   2
+  ],
+  [
+   167,
+   1
+  ],
+  [
+   167,
+   2
+  ],
+  [
+   194,
+   1
+  ],
+  [
+   194,
+   2
+  ],
+  [
+   268,
+   1
+  ],
+  [
+   278,
+   1
+  ]
+ ]
+}

@@ -1,0 +1,36 @@
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb ref_b1
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb codestral22_b1 gen_bcb/codestral22.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb dsc33_b1 gen_bcb/dsc33.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb llama8_b1 gen_bcb/llama8.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb phi4_b1 gen_bcb/phi4.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc14_b1 gen_bcb/qc14.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc32_b1 gen_bcb/qc32.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc7_b1 gen_bcb/qc7.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qwen3_14_b1 gen_bcb/qwen3_14.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb ref_b2
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb codestral22_b2 gen_bcb/codestral22.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb dsc33_b2 gen_bcb/dsc33.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb llama8_b2 gen_bcb/llama8.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb phi4_b2 gen_bcb/phi4.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc14_b2 gen_bcb/qc14.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc32_b2 gen_bcb/qc32.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc7_b2 gen_bcb/qc7.jsonl
+venvs/bcb233/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qwen3_14_b2 gen_bcb/qwen3_14.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb ref_p306
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb codestral22_p306 gen_bcb/codestral22.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb dsc33_p306 gen_bcb/dsc33.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb llama8_p306 gen_bcb/llama8.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb phi4_p306 gen_bcb/phi4.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc14_p306 gen_bcb/qc14.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc32_p306 gen_bcb/qc32.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc7_p306 gen_bcb/qc7.jsonl
+venvs/bcb306/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qwen3_14_p306 gen_bcb/qwen3_14.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb ref_p312
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb codestral22_p312 gen_bcb/codestral22.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb dsc33_p312 gen_bcb/dsc33.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb llama8_p312 gen_bcb/llama8.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb phi4_p312 gen_bcb/phi4.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc14_p312 gen_bcb/qc14.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc32_p312 gen_bcb/qc32.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qc7_p312 gen_bcb/qc7.jsonl
+venvs/bcb312/bin/python -I code/replay_bcb.py /home/user/work/p13_pandas3/data_bcb/tasks.jsonl /home/user/work/p13_pandas3/replay_bcb qwen3_14_p312 gen_bcb/qwen3_14.jsonl

@@ -1,0 +1,708 @@
+===== ref BigCodeBench/50 | undetected=False | resolution_only=False
+  call 0 (test_case_1): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Timezone']: dtype object -> str
+      ret[0]['Datetime']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_case_2): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Timezone']: dtype object -> str
+      ret[0]['Datetime']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_case_3): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Timezone']: dtype object -> str
+      ret[0]['Datetime']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 6 of 6
+===== ref BigCodeBench/85 | undetected=True | resolution_only=False
+  call 0 (test_correct_column_names): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_data_value_ranges): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_date_range): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 11 of 12
+===== ref BigCodeBench/88 | undetected=True | resolution_only=False
+  call 0 (test_dataframe_structure): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_different_seeds_produce_different_data): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_different_seeds_produce_different_data): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 7 of 7
+===== ref BigCodeBench/109 | undetected=True | resolution_only=False
+  call 0 (test_custom_items_and_locations): value_equal=False dtype_equal=True
+      ret.ax0.yticks: ['0.00', '0.25', '0.50', '0.75', '1.00', '1.25', '1.50', '1.75', '2.00', '2.25'] -> ['0.00', '0.25', '0.50', '0.75', '1.00', '1.25', '1.50', '1.75', '2.00']
+      ret.ax0.patches: [(-0.25, 0.0, 0.5, 2.0), (0.75, 0.0, 0.5, 0.0), (-0.25, 0.0, 0.5, 0.0), (0.75, 0.0, 0.5, 2.0)] -> [(-0.25, 0.0, 0.5, 2.0), (0.75, 0.0, 0.5, 0.0), (-0.25, 2.0, 0.5, 0.0), (0.75, 0.0, 0.5, 2.0)]
+  call 2 (test_plot_title_and_labels): value_equal=False dtype_equal=True
+      ret.ax0.yticks: ['0.00', '0.25', '0.50', '0.75', '1.00', '1.25', '1.50', '1.75', '2.00', '2.25'] -> ['0.00', '0.25', '0.50', '0.75', '1.00', '1.25', '1.50', '1.75', '2.00']
+      ret.ax0.patches: [(-0.25, 0.0, 0.5, 2.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 0.0), (2.75, 0.0, 0.5, 0.0), (3.75, 0.0, 0.5, 0.0), (-0.25, 0.0, 0.5, 0.0), (0.75, 0.0, 0.5, 1.... -> [(-0.25, 0.0, 0.5, 2.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 0.0), (2.75, 0.0, 0.5, 0.0), (3.75, 0.0, 0.5, 0.0), (-0.25, 2.0, 0.5, 0.0), (0.75, 0.0, 0.5, 1....
+  call 3 (test_return_type): value_equal=False dtype_equal=True
+      ret.ax0.yticks: ['0.00', '0.25', '0.50', '0.75', '1.00', '1.25', '1.50', '1.75', '2.00', '2.25'] -> ['0.00', '0.25', '0.50', '0.75', '1.00', '1.25', '1.50', '1.75', '2.00']
+      ret.ax0.patches: [(-0.25, 0.0, 0.5, 2.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 0.0), (2.75, 0.0, 0.5, 0.0), (3.75, 0.0, 0.5, 0.0), (-0.25, 0.0, 0.5, 0.0), (0.75, 0.0, 0.5, 1.... -> [(-0.25, 0.0, 0.5, 2.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 0.0), (2.75, 0.0, 0.5, 0.0), (3.75, 0.0, 0.5, 0.0), (-0.25, 2.0, 0.5, 0.0), (0.75, 0.0, 0.5, 1....
+  differing calls: 4 of 5
+===== ref BigCodeBench/120 | undetected=True | resolution_only=False
+  call 0 (test_date_within_range): value_equal=True dtype_equal=False
+      ret: dtype datetime64[ns] -> datetime64[us]
+  call 3 (test_reproducibility_with_seed): value_equal=True dtype_equal=False
+      ret: dtype datetime64[ns] -> datetime64[us]
+  call 4 (test_reproducibility_with_seed): value_equal=True dtype_equal=False
+      ret: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 8
+===== ref BigCodeBench/167 | undetected=True | resolution_only=False
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[0].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+      ret[1].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+  differing calls: 1 of 5
+===== ref BigCodeBench/234 | undetected=True | resolution_only=False
+  call 0 (test_correct_data_handling): value_equal=False dtype_equal=True
+      ret[1]: str "(<module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb233/lib/python3.11/site-packages/matplotlib/pyplot.py'>, <Axe... -> str "(<module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb306/lib/python3.11/site-packages/matplotlib/pyplot.py'>, <Axe...
+  call 1 (test_empty_dataframe): value_equal=False dtype_equal=True
+      ret[1]: str "(<module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb233/lib/python3.11/site-packages/matplotlib/pyplot.py'>, <Axe... -> str "(<module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb306/lib/python3.11/site-packages/matplotlib/pyplot.py'>, <Axe...
+  call 2 (test_linear_regression): value_equal=False dtype_equal=True
+      ret[1]: str "(<module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb233/lib/python3.11/site-packages/matplotlib/pyplot.py'>, <Axe... -> str "(<module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb306/lib/python3.11/site-packages/matplotlib/pyplot.py'>, <Axe...
+  differing calls: 4 of 6
+===== ref BigCodeBench/294 | undetected=True | resolution_only=False
+  call 0 (test_empty_dataframe): value_equal=False dtype_equal=False
+      ret: columns ['id', 'age', 'income'] -> ['age', 'income']
+      ret: shape (0, 3) -> (0, 2)
+      ret: columns dtype object -> str
+  differing calls: 1 of 7
+===== ref BigCodeBench/298 | undetected=True | resolution_only=False
+  call 2 (test_normal_case): value_equal=True dtype_equal=False
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 3 (test_plot_attributes): value_equal=True dtype_equal=False
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 4 (test_plot_point): value_equal=True dtype_equal=False
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 7
+===== ref BigCodeBench/343 | undetected=True | resolution_only=False
+  call 0 (test_color_length): value_equal=False dtype_equal=True
+      ret.ax0.ylabel: 'count' -> ''
+  call 3 (test_numeric_data): value_equal=False dtype_equal=True
+      ret.ax0.ylabel: 'count' -> ''
+  call 4 (test_pie_chart_title): value_equal=False dtype_equal=True
+      ret.ax0.ylabel: 'count' -> ''
+  differing calls: 4 of 6
+===== ref BigCodeBench/422 | undetected=True | resolution_only=False
+  call 6 (test_case_6): value_equal=False dtype_equal=True
+      ret[3]: dtype object -> str
+      ret[3]: values differ: [<NA>] -> [nan] (NA 1 -> 1)
+  differing calls: 1 of 7
+===== ref BigCodeBench/462 | undetected=True | resolution_only=False
+  call 11 (test_case_8): value_equal=False dtype_equal=True
+      ret[1].ax0.xticks: ['d', 'a', 'e', 'b', 'c'] -> ['d', 'e', 'a', 'b', 'c']
+  differing calls: 1 of 13
+===== ref BigCodeBench/503 | undetected=False | resolution_only=False
+  call 0 (test_case_1): value_equal=True dtype_equal=False
+      ret: index dtype datetime64[ns] -> datetime64[s]
+      ret: columns dtype object -> str
+      ret['AAPL']: index dtype datetime64[ns] -> datetime64[s]
+      ret['GOOGL']: index dtype datetime64[ns] -> datetime64[s]
+      ret['MSFT']: index dtype datetime64[ns] -> datetime64[s]
+      ret['AMZN']: index dtype datetime64[ns] -> datetime64[s]
+      ret['FB']: index dtype datetime64[ns] -> datetime64[s]
+  call 1 (test_case_2): value_equal=True dtype_equal=False
+      ret: index dtype datetime64[ns] -> datetime64[s]
+      ret: columns dtype object -> str
+      ret['AAPL']: index dtype datetime64[ns] -> datetime64[s]
+      ret['GOOGL']: index dtype datetime64[ns] -> datetime64[s]
+      ret['MSFT']: index dtype datetime64[ns] -> datetime64[s]
+      ret['AMZN']: index dtype datetime64[ns] -> datetime64[s]
+      ret['FB']: index dtype datetime64[ns] -> datetime64[s]
+  call 2 (test_case_3): value_equal=True dtype_equal=False
+      ret: index dtype datetime64[ns] -> datetime64[s]
+      ret: columns dtype object -> str
+      ret['AAPL']: index dtype datetime64[ns] -> datetime64[s]
+      ret['GOOGL']: index dtype datetime64[ns] -> datetime64[s]
+      ret['MSFT']: index dtype datetime64[ns] -> datetime64[s]
+      ret['AMZN']: index dtype datetime64[ns] -> datetime64[s]
+      ret['FB']: index dtype datetime64[ns] -> datetime64[s]
+  differing calls: 8 of 13
+===== ref BigCodeBench/616 | undetected=True | resolution_only=False
+  call 0 (test_custom_penalty_cost): value_equal=False dtype_equal=True
+      ret[1].ax0.patches: [(-0.25, 0.0, 0.5, 5.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 1.0), (2.75, 0.0, 0.5, 1.0), (3.75, 0.0, 0.5, 5.0), (-0.25, 0.0, 0.5, 0.0), (0.75, 0.0, 0.5, 10... -> [(-0.25, 0.0, 0.5, 5.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 1.0), (2.75, 0.0, 0.5, 1.0), (3.75, 0.0, 0.5, 5.0), (-0.25, 5.0, 0.5, 0.0), (0.75, 0.0, 0.5, 10...
+  call 1 (test_negative_input): value_equal=False dtype_equal=True
+      ret[1].ax0.patches: [(-0.25, 0.0, 0.5, 5.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 1.0), (2.75, 0.0, 0.5, 1.0), (3.75, 0.0, 0.5, 5.0), (-0.25, 0.0, 0.5, 0.0), (0.75, 0.0, 0.5, 20... -> [(-0.25, 0.0, 0.5, 5.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 1.0), (2.75, 0.0, 0.5, 1.0), (3.75, 0.0, 0.5, 5.0), (-0.25, 5.0, 0.5, 0.0), (0.75, 0.0, 0.5, 20...
+  call 2 (test_positive_outcomes): value_equal=False dtype_equal=True
+      ret[1].ax0.patches: [(-0.25, 0.0, 0.5, 5.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 1.0), (2.75, 0.0, 0.5, 1.0), (3.75, 0.0, 0.5, 5.0), (-0.25, 0.0, 0.5, 0.0), (0.75, 0.0, 0.5, 20... -> [(-0.25, 0.0, 0.5, 5.0), (0.75, 0.0, 0.5, 0.0), (1.75, 0.0, 0.5, 1.0), (2.75, 0.0, 0.5, 1.0), (3.75, 0.0, 0.5, 5.0), (-0.25, 5.0, 0.5, 0.0), (0.75, 0.0, 0.5, 20...
+  differing calls: 4 of 5
+===== ref BigCodeBench/760 | undetected=True | resolution_only=False
+  call 0 (test_custom_parameters): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Date of Birth']: dtype datetime64[ns] -> datetime64[us]
+      ret['Email']: dtype object -> str
+  call 1 (test_dataframe_structure): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Date of Birth']: dtype datetime64[ns] -> datetime64[us]
+      ret['Email']: dtype object -> str
+  call 4 (test_randomness_and_encoding): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Date of Birth']: dtype datetime64[ns] -> datetime64[us]
+      ret['Email']: dtype object -> str
+  differing calls: 5 of 7
+===== ref BigCodeBench/875 | undetected=False | resolution_only=False
+  call 0 (test_all_none): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Name']: values differ: ['John', None] -> ['John', nan] (NA 1 -> 1)
+      ret['Occupation']: dtype object -> str
+      ret['Occupation']: values differ: ['Engineer', None] -> ['Engineer', nan] (NA 1 -> 1)
+  call 4 (test_random_fill): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Name']: values differ: ['John', None] -> ['John', nan] (NA 1 -> 1)
+  call 7 (test_uneven_tuples): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Occupation']: dtype object -> str
+      ret['Occupation']: values differ: ['Engineer', 'Doctor', None] -> ['Engineer', 'Doctor', nan] (NA 1 -> 1)
+  differing calls: 3 of 8
+===== ref BigCodeBench/942 | undetected=True | resolution_only=False
+  call 0 (test_case_1): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[0]['Category']: dtype object -> str
+  call 1 (test_case_2): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[0]['Category']: dtype object -> str
+  call 2 (test_case_3): value_equal=True dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[0]['Category']: dtype object -> str
+  differing calls: 5 of 5
+===== ref BigCodeBench/981 | undetected=True | resolution_only=False
+  call 0 (test_multiple_series_names): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_3']: index dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_plot_attributes): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+  call 3 (test_seed_reproducibility): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+  differing calls: 6 of 8
+===== ref BigCodeBench/1022 | undetected=True | resolution_only=False
+  call 3 (test_no_future_dates): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 4 (test_valid_input): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 2 of 5
+===== ref BigCodeBench/1031 | undetected=True | resolution_only=False
+  call 0 (test_default_parameter): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['pko', 'yaq', 'uaj', 'xll', 'ulj', 'nlm', 'bak', 'czz', 'oxy', 'pad', 'kqk', 'zxi', 'siq', 'gyj', 'upz', 'lkq', 'guq', 'zfo', 'pmg', 'nis', 'wkw', 'tvb', 'cdv'... -> ['nyc', 'pko', 'gyj', 'siq', 'bak', 'nlm', 'ulj', 'hcl', 'oxy', 'kqk', 'xll', 'tvb', 'voi', 'pad', 'zfo', 'upz', 'zth', 'pco', 'pmg', 'wkw', 'cdv', 'adp', 'zxi'...
+  call 1 (test_large_number_of_rows): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['dnv', 'hfb', 'ktw', 'vdz', 'ocl', 'yuc', 'tfd', 'nzz', 'osd', 'vji', 'fsi', 'pxx', 'dpa', 'hdx', 'yga', 'xay', 'clo', 'ggz', 'nry', 'qdp', 'rwt', 'kgi', 'kdg'... -> ['dnv', 'nry', 'kgi', 'qts', 'qrx', 'rwt', 'hwm', 'qdi', 'xay', 'dfu', 'qdp', 'osd', 'ktw', 'jkn', 'tfd', 'map', 'dpa', 'hdx', 'yuc', 'xns', 'eiq', 'pxx', 'kdg'...
+  differing calls: 2 of 5
+===== ref BigCodeBench/1046 | undetected=True | resolution_only=False
+  call 0 (test_correct_columns): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_date_range): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_leap_year): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 5
+===== codestral22 BigCodeBench/85 | undetected=True | resolution_only=False
+  call 0 (test_correct_column_names): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000'], [8.727...
+  call 1 (test_data_value_ranges): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 2 (test_date_range): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 11 of 12
+===== codestral22 BigCodeBench/88 | undetected=True | resolution_only=False
+  call 0 (test_dataframe_structure): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 1 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 2 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 7 of 7
+===== codestral22 BigCodeBench/167 | undetected=True | resolution_only=False
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[0].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+      ret[1].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+  differing calls: 1 of 5
+===== codestral22 BigCodeBench/462 | undetected=True | resolution_only=False
+  call 11 (test_case_8): value_equal=False dtype_equal=True
+      ret[1].ax0.xticks: ['d', 'a', 'e', 'b', 'c'] -> ['d', 'e', 'a', 'b', 'c']
+  differing calls: 1 of 13
+===== codestral22 BigCodeBench/1022 | undetected=True | resolution_only=False
+  call 3 (test_no_future_dates): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 4 (test_valid_input): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 2 of 5
+===== codestral22 BigCodeBench/1031 | undetected=True | resolution_only=False
+  call 0 (test_default_parameter): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['pko', 'yaq', 'uaj', 'xll', 'ulj', 'nlm', 'bak', 'czz', 'oxy', 'pad', 'kqk', 'zxi', 'siq', 'gyj', 'upz', 'lkq', 'guq', 'zfo', 'pmg', 'nis', 'wkw', 'tvb', 'cdv'... -> ['nyc', 'pko', 'gyj', 'siq', 'bak', 'nlm', 'ulj', 'hcl', 'oxy', 'kqk', 'xll', 'tvb', 'voi', 'pad', 'zfo', 'upz', 'zth', 'pco', 'pmg', 'wkw', 'cdv', 'adp', 'zxi'...
+  call 1 (test_large_number_of_rows): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['dnv', 'hfb', 'ktw', 'vdz', 'ocl', 'yuc', 'tfd', 'nzz', 'osd', 'vji', 'fsi', 'pxx', 'dpa', 'hdx', 'yga', 'xay', 'clo', 'ggz', 'nry', 'qdp', 'rwt', 'kgi', 'kdg'... -> ['dnv', 'nry', 'kgi', 'qts', 'qrx', 'rwt', 'hwm', 'qdi', 'xay', 'dfu', 'qdp', 'osd', 'ktw', 'jkn', 'tfd', 'map', 'dpa', 'hdx', 'yuc', 'xns', 'eiq', 'pxx', 'kdg'...
+  differing calls: 2 of 5
+===== codestral22 BigCodeBench/1046 | undetected=True | resolution_only=False
+  call 0 (test_correct_columns): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_date_range): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_leap_year): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 5
+===== codestral22 BigCodeBench/1062 | undetected=True | resolution_only=False
+  call 0 (test_basic_functionality): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000', '2020-01-03T00:00:00.000000000', '2020-01-04T00:00:00.000000000', '2020-01-05T00:00:00.0000... -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000', '2020-01-03T00:00:00.000000', '2020-01-04T00:00:00.000000', '2020-01-05T00:00:00.000000'], [3.0, ...
+  call 2 (test_negative_values): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000'], [-6.0, -15.0])] -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000'], [-6.0, -15.0])]
+  call 3 (test_single_row_array): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000'], [6.0])] -> [(['2020-01-01T00:00:00.000000'], [6.0])]
+  differing calls: 4 of 5
+===== dsc33 BigCodeBench/88 | undetected=True | resolution_only=False
+  call 0 (test_dataframe_structure): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 1 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 2 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 7 of 7
+===== dsc33 BigCodeBench/167 | undetected=True | resolution_only=False
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[0].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+      ret[1].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+  differing calls: 1 of 5
+===== dsc33 BigCodeBench/591 | undetected=True | resolution_only=False
+  call 0 (test_case_1): value_equal=False dtype_equal=True
+      ret[1].ax0.collections: [[], [[20811.266269130625, 49.0]], []] -> [[], [[20811.308866847838, 49.0]], []]
+  call 1 (test_case_2): value_equal=False dtype_equal=True
+      ret[1].ax0.xticks: ['12-24 06', '12-24 09', '12-24 12', '12-24 15', '12-24 18', '12-24 21', '12-25 00', '12-25 03', '12-25 06'] -> ['12-24 09', '12-24 12', '12-24 15', '12-24 18', '12-24 21', '12-25 00', '12-25 03', '12-25 06']
+      ret[1].ax0.collections: [[[20811.391270158358, 5.0], [20811.807936825026, 27.0], [20811.891270158358, 17.0], [20811.97460349169, 17.0], [20812.057936825026, 12.0]], [[20811.26627015835... -> [[[20811.43386747928, 5.0], [20811.85053414595, 27.0], [20811.93386747928, 17.0], [20812.017200812614, 17.0], [20812.10053414595, 12.0]], [[20811.30886747928, 4...
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[1].ax0.collections: [[[20811.391270964315, 5.0], [20811.807937630983, 27.0], [20811.891270964315, 17.0], [20811.97460429765, 17.0], [20812.057937630983, 12.0], [20812.307937630983,... -> [[[20811.433867976622, 5.0], [20811.850534643287, 27.0], [20811.933867976622, 17.0], [20812.017201309955, 17.0], [20812.100534643287, 12.0], [20812.350534643287...
+  differing calls: 5 of 5
+===== dsc33 BigCodeBench/875 | undetected=False | resolution_only=False
+  call 0 (test_all_none): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Name']: values differ: ['John', None] -> ['John', nan] (NA 1 -> 1)
+      ret['Occupation']: dtype object -> str
+      ret['Occupation']: values differ: ['Engineer', None] -> ['Engineer', nan] (NA 1 -> 1)
+  call 4 (test_random_fill): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: values differ at 1 rows, e.g. [(1, None, 64.30325304733049)] (NA count 1 -> 0; None in a: 1, in b: 0)
+      ret['Age']: values differ at 1 rows, e.g. [(1, np.float64(64.30325304733049), np.float64(3.4760647670440266))] (NA count 0 -> 0; None in a: 0, in b: 0)
+  call 7 (test_uneven_tuples): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Occupation']: dtype object -> str
+      ret['Occupation']: values differ: ['Engineer', 'Doctor', None] -> ['Engineer', 'Doctor', nan] (NA 1 -> 1)
+  differing calls: 3 of 8
+===== dsc33 BigCodeBench/1043 | undetected=True | resolution_only=False
+  call 1 (test_extra_categories): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['A', 'B', 'C', 'D', 'E', 'G', 'F'] -> ['A', 'B', 'C', 'D', 'E', 'F', 'G']
+  differing calls: 1 of 5
+===== llama8 BigCodeBench/85 | undetected=True | resolution_only=False
+  call 0 (test_correct_column_names): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000'], [8.727...
+  call 1 (test_data_value_ranges): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 2 (test_date_range): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 11 of 12
+===== llama8 BigCodeBench/167 | undetected=True | resolution_only=False
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[0].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 61.0, 0.5), (0.0, 1.75, 79.0, 0.5), (0.0, 2.75, 87.0, 0.5), (0.0, 3.75, 26.0, 0.5), (0.0, 4.75, 92.0, 0.5), (0.0, 5.75, 31... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 61.0, 0.5), (0.0, 1.75, 79.0, 0.5), (0.0, 2.75, 87.0, 0.5), (0.0, 3.75, 26.0, 0.5), (0.0, 4.75, 92.0, 0.5), (0.0, 5.75, 31...
+      ret[1].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 61.0, 0.5), (0.0, 1.75, 79.0, 0.5), (0.0, 2.75, 87.0, 0.5), (0.0, 3.75, 26.0, 0.5), (0.0, 4.75, 92.0, 0.5), (0.0, 5.75, 31... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 61.0, 0.5), (0.0, 1.75, 79.0, 0.5), (0.0, 2.75, 87.0, 0.5), (0.0, 3.75, 26.0, 0.5), (0.0, 4.75, 92.0, 0.5), (0.0, 5.75, 31...
+  differing calls: 1 of 5
+===== llama8 BigCodeBench/462 | undetected=True | resolution_only=False
+  call 11 (test_case_8): value_equal=False dtype_equal=True
+      ret[1].ax0.xticks: ['d', 'a', 'e', 'b', 'c'] -> ['d', 'e', 'a', 'b', 'c']
+  differing calls: 1 of 13
+===== llama8 BigCodeBench/591 | undetected=True | resolution_only=False
+  call 0 (test_case_1): value_equal=False dtype_equal=True
+      ret[1]: str "('custom_data.csv', <module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb233/lib/python3.11/site-packages/matplotli... -> str "('custom_data.csv', <module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb306/lib/python3.11/site-packages/matplotli...
+  call 1 (test_case_2): value_equal=False dtype_equal=True
+      ret[1]: str "('custom_data.csv', <module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb233/lib/python3.11/site-packages/matplotli... -> str "('custom_data.csv', <module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb306/lib/python3.11/site-packages/matplotli...
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[1]: str "('custom_data.csv', <module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb233/lib/python3.11/site-packages/matplotli... -> str "('custom_data.csv', <module 'matplotlib.pyplot' from '/home/user/work/p13_pandas3/venvs/bcb306/lib/python3.11/site-packages/matplotli...
+  differing calls: 5 of 5
+===== llama8 BigCodeBench/1031 | undetected=True | resolution_only=False
+  call 0 (test_default_parameter): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['pms', 'oto', 'zzy', 'ejd', 'ehy', 'usm', 'jrt', 'nfa', 'qpr', 'dbt', 'tgc', 'vax', 'pub', 'ehj', 'uca', 'qzh', 'vpz', 'aqt', 'kfh', 'wez', 'ncd', 'ens', 'dnt'... -> ['ejd', 'qzh', 'dbt', 'jln', 'jul', 'ehy', 'uca', 'kfh', 'qpr', 'zdi', 'usm', 'jrt', 'vax', 'ehj', 'wez', 'ens', 'ncd', 'oto', 'pub', 'uwq', 'tdt', 'aqt', 'vpz'...
+  call 1 (test_large_number_of_rows): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['slr', 'uyw', 'osh', 'olv', 'dog', 'lnh', 'ncn', 'ymn', 'koi', 'wsz', 'ako', 'exq', 'dkc', 'mcd', 'pjl', 'qpi', 'jno', 'awj', 'cjs', 'dtl', 'nbw', 'axy', 'djw'... -> ['uyw', 'dog', 'slr', 'olv', 'osh', 'eqq', 'dtl', 'pjl', 'ako', 'koi', 'umm', 'xyu', 'ypi', 'ewr', 'try', 'ueu', 'wgd', 'euw', 'vjg', 'kfo', 'idh', 'kwk', 'kgs'...
+  differing calls: 2 of 5
+===== llama8 BigCodeBench/1062 | undetected=True | resolution_only=False
+  call 0 (test_basic_functionality): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000', '2020-01-03T00:00:00.000000000', '2020-01-04T00:00:00.000000000', '2020-01-05T00:00:00.0000... -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000', '2020-01-03T00:00:00.000000', '2020-01-04T00:00:00.000000', '2020-01-05T00:00:00.000000'], [3.0, ...
+  call 2 (test_negative_values): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000'], [-6.0, -15.0])] -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000'], [-6.0, -15.0])]
+  call 3 (test_single_row_array): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000'], [6.0])] -> [(['2020-01-01T00:00:00.000000'], [6.0])]
+  differing calls: 4 of 5
+===== phi4 BigCodeBench/88 | undetected=True | resolution_only=False
+  call 0 (test_dataframe_structure): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 1 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 2 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 7 of 7
+===== phi4 BigCodeBench/167 | undetected=True | resolution_only=False
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[0].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+      ret[1].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+  differing calls: 1 of 5
+===== phi4 BigCodeBench/294 | undetected=True | resolution_only=False
+  call 0 (test_empty_dataframe): value_equal=False dtype_equal=False
+      ret: columns ['id', 'age', 'income'] -> ['age', 'income']
+      ret: shape (0, 3) -> (0, 2)
+      ret: index dtype object -> int64
+      ret: columns dtype object -> str
+      ret['age']: index dtype object -> int64
+      ret['age']: values differ: [] -> [] (NA 0 -> 0)
+      ret['income']: index dtype object -> int64
+      ret['income']: values differ: [] -> [] (NA 0 -> 0)
+  call 1 (test_example_dataframe): value_equal=False dtype_equal=False
+      ret: columns ['id', 'age', 'income'] -> ['age', 'income']
+      ret: shape (6, 3) -> (6, 2)
+      ret: columns dtype object -> str
+  call 3 (test_large_data): value_equal=False dtype_equal=False
+      ret: columns ['id', 'age', 'income'] -> ['age', 'income']
+      ret: shape (1000, 3) -> (1000, 2)
+      ret: columns dtype object -> str
+  differing calls: 6 of 7
+===== phi4 BigCodeBench/462 | undetected=True | resolution_only=False
+  call 11 (test_case_8): value_equal=False dtype_equal=True
+      ret[1].ax0.xticks: ['d', 'a', 'e', 'b', 'c'] -> ['d', 'e', 'a', 'b', 'c']
+  differing calls: 1 of 13
+===== phi4 BigCodeBench/875 | undetected=False | resolution_only=False
+  call 0 (test_all_none): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Name']: values differ: ['John', None] -> ['John', nan] (NA 1 -> 1)
+      ret['Occupation']: dtype object -> str
+      ret['Occupation']: values differ: ['Engineer', None] -> ['Engineer', nan] (NA 1 -> 1)
+  call 4 (test_random_fill): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Name']: values differ: ['John', None] -> ['John', nan] (NA 1 -> 1)
+  call 7 (test_uneven_tuples): value_equal=False dtype_equal=True
+      ret: columns dtype object -> str
+      ret['Name']: dtype object -> str
+      ret['Occupation']: dtype object -> str
+      ret['Occupation']: values differ: ['Engineer', 'Doctor', None] -> ['Engineer', 'Doctor', nan] (NA 1 -> 1)
+  differing calls: 3 of 8
+===== phi4 BigCodeBench/1022 | undetected=True | resolution_only=False
+  call 3 (test_no_future_dates): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 4 (test_valid_input): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 2 of 5
+===== phi4 BigCodeBench/1031 | undetected=True | resolution_only=False
+  call 0 (test_default_parameter): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['pko', 'yaq', 'uaj', 'xll', 'ulj', 'nlm', 'bak', 'czz', 'oxy', 'pad', 'kqk', 'zxi', 'siq', 'gyj', 'upz', 'lkq', 'guq', 'zfo', 'pmg', 'nis', 'wkw', 'tvb', 'cdv'... -> ['nyc', 'pko', 'gyj', 'siq', 'bak', 'nlm', 'ulj', 'hcl', 'oxy', 'kqk', 'xll', 'tvb', 'voi', 'pad', 'zfo', 'upz', 'zth', 'pco', 'pmg', 'wkw', 'cdv', 'adp', 'zxi'...
+  call 1 (test_large_number_of_rows): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['dnv', 'hfb', 'ktw', 'vdz', 'ocl', 'yuc', 'tfd', 'nzz', 'osd', 'vji', 'fsi', 'pxx', 'dpa', 'hdx', 'yga', 'xay', 'clo', 'ggz', 'nry', 'qdp', 'rwt', 'kgi', 'kdg'... -> ['dnv', 'nry', 'kgi', 'qts', 'qrx', 'rwt', 'hwm', 'qdi', 'xay', 'dfu', 'qdp', 'osd', 'ktw', 'jkn', 'tfd', 'map', 'dpa', 'hdx', 'yuc', 'xns', 'eiq', 'pxx', 'kdg'...
+  differing calls: 2 of 5
+===== phi4 BigCodeBench/1046 | undetected=True | resolution_only=False
+  call 0 (test_correct_columns): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_date_range): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_leap_year): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 5
+===== qc14 BigCodeBench/167 | undetected=True | resolution_only=False
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[0].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+      ret[1].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+  differing calls: 1 of 5
+===== qc14 BigCodeBench/462 | undetected=True | resolution_only=False
+  call 11 (test_case_8): value_equal=False dtype_equal=True
+      ret[1].ax0.xticks: ['d', 'a', 'e', 'b', 'c'] -> ['d', 'e', 'a', 'b', 'c']
+  differing calls: 1 of 13
+===== qc14 BigCodeBench/981 | undetected=True | resolution_only=False
+  call 0 (test_multiple_series_names): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_3']: index dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_plot_attributes): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+  call 3 (test_seed_reproducibility): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+  differing calls: 6 of 8
+===== qc14 BigCodeBench/1031 | undetected=True | resolution_only=False
+  call 0 (test_default_parameter): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['pko', 'yaq', 'uaj', 'xll', 'ulj', 'nlm', 'bak', 'czz', 'oxy', 'pad', 'kqk', 'zxi', 'siq', 'gyj', 'upz', 'lkq', 'guq', 'zfo', 'pmg', 'nis', 'wkw', 'tvb', 'cdv'... -> ['nyc', 'pko', 'gyj', 'siq', 'bak', 'nlm', 'ulj', 'hcl', 'oxy', 'kqk', 'xll', 'tvb', 'voi', 'pad', 'zfo', 'upz', 'zth', 'pco', 'pmg', 'wkw', 'cdv', 'adp', 'zxi'...
+  call 1 (test_large_number_of_rows): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['dnv', 'hfb', 'ktw', 'vdz', 'ocl', 'yuc', 'tfd', 'nzz', 'osd', 'vji', 'fsi', 'pxx', 'dpa', 'hdx', 'yga', 'xay', 'clo', 'ggz', 'nry', 'qdp', 'rwt', 'kgi', 'kdg'... -> ['dnv', 'nry', 'kgi', 'qts', 'qrx', 'rwt', 'hwm', 'qdi', 'xay', 'dfu', 'qdp', 'osd', 'ktw', 'jkn', 'tfd', 'map', 'dpa', 'hdx', 'yuc', 'xns', 'eiq', 'pxx', 'kdg'...
+  differing calls: 2 of 5
+===== qc14 BigCodeBench/1046 | undetected=True | resolution_only=False
+  call 0 (test_correct_columns): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_date_range): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_leap_year): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 5
+===== qc14 BigCodeBench/1062 | undetected=True | resolution_only=False
+  call 0 (test_basic_functionality): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000', '2020-01-03T00:00:00.000000000', '2020-01-04T00:00:00.000000000', '2020-01-05T00:00:00.0000... -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000', '2020-01-03T00:00:00.000000', '2020-01-04T00:00:00.000000', '2020-01-05T00:00:00.000000'], [3.0, ...
+  call 2 (test_negative_values): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000'], [-6.0, -15.0])] -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000'], [-6.0, -15.0])]
+  call 3 (test_single_row_array): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000'], [6.0])] -> [(['2020-01-01T00:00:00.000000'], [6.0])]
+  differing calls: 4 of 5
+===== qc32 BigCodeBench/88 | undetected=True | resolution_only=False
+  call 0 (test_dataframe_structure): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 1 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 2 (test_different_seeds_produce_different_data): value_equal=False dtype_equal=False
+      ret[0]: columns dtype object -> str
+      ret[0]['Date']: dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 7 of 7
+===== qc32 BigCodeBench/110 | undetected=True | resolution_only=False
+  call 0 (test_date_conversion): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 3 (test_plot_title_and_labels): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 4 (test_return_type): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 4 of 6
+===== qc32 BigCodeBench/462 | undetected=True | resolution_only=False
+  call 11 (test_case_8): value_equal=False dtype_equal=True
+      ret[1].ax0.xticks: ['d', 'a', 'e', 'b', 'c'] -> ['d', 'e', 'a', 'b', 'c']
+  differing calls: 1 of 13
+===== qc32 BigCodeBench/981 | undetected=True | resolution_only=False
+  call 0 (test_multiple_series_names): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_3']: index dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_plot_attributes): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+  call 3 (test_seed_reproducibility): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+  differing calls: 6 of 8
+===== qc32 BigCodeBench/1043 | undetected=True | resolution_only=False
+  call 1 (test_extra_categories): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['A', 'B', 'C', 'D', 'E', 'F', 'G'] -> ['A', 'B', 'C', 'D', 'E', 'G', 'F']
+  differing calls: 1 of 5
+===== qc32 BigCodeBench/1046 | undetected=True | resolution_only=False
+  call 0 (test_correct_columns): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_date_range): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_leap_year): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 5
+===== qc32 BigCodeBench/1062 | undetected=True | resolution_only=False
+  call 0 (test_basic_functionality): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000', '2020-01-03T00:00:00.000000000', '2020-01-04T00:00:00.000000000', '2020-01-05T00:00:00.0000... -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000', '2020-01-03T00:00:00.000000', '2020-01-04T00:00:00.000000', '2020-01-05T00:00:00.000000'], [3.0, ...
+  call 2 (test_negative_values): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000'], [-6.0, -15.0])] -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000'], [-6.0, -15.0])]
+  call 3 (test_single_row_array): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000'], [6.0])] -> [(['2020-01-01T00:00:00.000000'], [6.0])]
+  differing calls: 4 of 5
+===== qc7 BigCodeBench/106 | undetected=True | resolution_only=False
+  call 2 (test_plot_labels): value_equal=False dtype_equal=True
+      ret[2].ax0.lines: [(['2022-01-02T00:00:00.000000000', '2022-01-13T00:00:00.000000000', '2022-02-01T00:00:00.000000000', '2022-02-23T00:00:00.000000000', '2022-03-05T00:00:00.0000... -> [(['2022-01-02T00:00:00.000000', '2022-01-13T00:00:00.000000', '2022-02-01T00:00:00.000000', '2022-02-23T00:00:00.000000', '2022-03-05T00:00:00.000000'], [10.0,...
+  call 3 (test_return_types): value_equal=False dtype_equal=True
+      ret[2].ax0.lines: [(['2022-01-02T00:00:00.000000000', '2022-01-13T00:00:00.000000000', '2022-02-01T00:00:00.000000000', '2022-02-23T00:00:00.000000000', '2022-03-05T00:00:00.0000... -> [(['2022-01-02T00:00:00.000000', '2022-01-13T00:00:00.000000', '2022-02-01T00:00:00.000000', '2022-02-23T00:00:00.000000', '2022-03-05T00:00:00.000000'], [10.0,...
+  differing calls: 2 of 4
+===== qc7 BigCodeBench/167 | undetected=True | resolution_only=False
+  call 2 (test_case_3): value_equal=False dtype_equal=True
+      ret[0].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+      ret[1].ax0.patches: [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62.... -> [(0.0, -0.25, 49.0, 0.5), (0.0, 0.75, 97.0, 0.5), (0.0, 1.75, 53.0, 0.5), (0.0, 2.75, 5.0, 0.5), (0.0, 3.75, 33.0, 0.5), (0.0, 4.75, 65.0, 0.5), (0.0, 5.75, 62....
+  differing calls: 1 of 5
+===== qc7 BigCodeBench/981 | undetected=True | resolution_only=False
+  call 0 (test_multiple_series_names): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_3']: index dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_plot_attributes): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+  call 3 (test_seed_reproducibility): value_equal=True dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+  differing calls: 6 of 8
+===== qc7 BigCodeBench/1031 | undetected=True | resolution_only=False
+  call 0 (test_default_parameter): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['pko', 'yaq', 'uaj', 'xll', 'ulj', 'nlm', 'bak', 'czz', 'oxy', 'pad', 'kqk', 'zxi', 'siq', 'gyj', 'upz', 'lkq', 'guq', 'zfo', 'pmg', 'nis', 'wkw', 'tvb', 'cdv'... -> ['nyc', 'pko', 'gyj', 'siq', 'bak', 'nlm', 'ulj', 'hcl', 'oxy', 'kqk', 'xll', 'tvb', 'voi', 'pad', 'zfo', 'upz', 'zth', 'pco', 'pmg', 'wkw', 'cdv', 'adp', 'zxi'...
+  call 1 (test_large_number_of_rows): value_equal=False dtype_equal=True
+      ret.ax0.xticks: ['dnv', 'hfb', 'ktw', 'vdz', 'ocl', 'yuc', 'tfd', 'nzz', 'osd', 'vji', 'fsi', 'pxx', 'dpa', 'hdx', 'yga', 'xay', 'clo', 'ggz', 'nry', 'qdp', 'rwt', 'kgi', 'kdg'... -> ['dnv', 'nry', 'kgi', 'qts', 'qrx', 'rwt', 'hwm', 'qdi', 'xay', 'dfu', 'qdp', 'osd', 'ktw', 'jkn', 'tfd', 'map', 'dpa', 'hdx', 'yuc', 'xns', 'eiq', 'pxx', 'kdg'...
+  differing calls: 2 of 5
+===== qc7 BigCodeBench/1062 | undetected=True | resolution_only=False
+  call 0 (test_basic_functionality): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000', '2020-01-03T00:00:00.000000000', '2020-01-04T00:00:00.000000000', '2020-01-05T00:00:00.0000... -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000', '2020-01-03T00:00:00.000000', '2020-01-04T00:00:00.000000', '2020-01-05T00:00:00.000000'], [3.0, ...
+  call 2 (test_negative_values): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000', '2020-01-02T00:00:00.000000000'], [-6.0, -15.0])] -> [(['2020-01-01T00:00:00.000000', '2020-01-02T00:00:00.000000'], [-6.0, -15.0])]
+  call 3 (test_single_row_array): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2020-01-01T00:00:00.000000000'], [6.0])] -> [(['2020-01-01T00:00:00.000000'], [6.0])]
+  differing calls: 4 of 5
+===== qwen3_14 BigCodeBench/106 | undetected=True | resolution_only=False
+  call 2 (test_plot_labels): value_equal=False dtype_equal=True
+      ret[2].ax0.lines: [(['2022-01-02T00:00:00.000000000', '2022-01-13T00:00:00.000000000', '2022-02-01T00:00:00.000000000', '2022-02-23T00:00:00.000000000', '2022-03-05T00:00:00.0000... -> [(['2022-01-02T00:00:00.000000', '2022-01-13T00:00:00.000000', '2022-02-01T00:00:00.000000', '2022-02-23T00:00:00.000000', '2022-03-05T00:00:00.000000'], [7.970...
+  call 3 (test_return_types): value_equal=False dtype_equal=True
+      ret[2].ax0.lines: [(['2022-01-02T00:00:00.000000000', '2022-01-13T00:00:00.000000000', '2022-02-01T00:00:00.000000000', '2022-02-23T00:00:00.000000000', '2022-03-05T00:00:00.0000... -> [(['2022-01-02T00:00:00.000000', '2022-01-13T00:00:00.000000', '2022-02-01T00:00:00.000000', '2022-02-23T00:00:00.000000', '2022-03-05T00:00:00.000000'], [7.970...
+  differing calls: 2 of 4
+===== qwen3_14 BigCodeBench/110 | undetected=True | resolution_only=False
+  call 0 (test_date_conversion): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 3 (test_plot_title_and_labels): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  call 4 (test_return_type): value_equal=False dtype_equal=True
+      ret.ax0.lines: [(['2021-01-01T00:00:00.000000000', '2021-01-02T00:00:00.000000000', '2021-01-03T00:00:00.000000000', '2021-01-04T00:00:00.000000000', '2021-01-05T00:00:00.0000... -> [(['2021-01-01T00:00:00.000000', '2021-01-02T00:00:00.000000', '2021-01-03T00:00:00.000000', '2021-01-04T00:00:00.000000', '2021-01-05T00:00:00.000000', '2021-0...
+  differing calls: 4 of 6
+===== qwen3_14 BigCodeBench/294 | undetected=True | resolution_only=False
+  call 0 (test_empty_dataframe): value_equal=False dtype_equal=False
+      ret: columns ['id', 'age', 'income'] -> ['age', 'income']
+      ret: shape (0, 3) -> (0, 2)
+      ret: columns dtype object -> str
+  call 1 (test_example_dataframe): value_equal=False dtype_equal=False
+      ret: columns ['id', 'age', 'income'] -> ['age', 'income']
+      ret: shape (6, 3) -> (6, 2)
+      ret: columns dtype object -> str
+  call 3 (test_large_data): value_equal=False dtype_equal=False
+      ret: columns ['id', 'age', 'income'] -> ['age', 'income']
+      ret: shape (1000, 3) -> (1000, 2)
+      ret: columns dtype object -> str
+  differing calls: 6 of 7
+===== qwen3_14 BigCodeBench/981 | undetected=True | resolution_only=False
+  call 0 (test_multiple_series_names): value_equal=False dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_3']: index dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2022-01-01T00:00:00.000000000', '2022-01-02T00:00:00.000000000', '2022-01-03T00:00:00.000000000', '2022-01-04T00:00:00.000000000', '2022-01-05T00:00:00.0000... -> [(['2022-01-01T00:00:00.000000', '2022-01-02T00:00:00.000000', '2022-01-03T00:00:00.000000', '2022-01-04T00:00:00.000000', '2022-01-05T00:00:00.000000'], [81.0,...
+  call 2 (test_plot_attributes): value_equal=False dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]['series_2']: index dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2022-01-01T00:00:00.000000000', '2022-01-02T00:00:00.000000000', '2022-01-03T00:00:00.000000000', '2022-01-04T00:00:00.000000000', '2022-01-05T00:00:00.0000... -> [(['2022-01-01T00:00:00.000000', '2022-01-02T00:00:00.000000', '2022-01-03T00:00:00.000000', '2022-01-04T00:00:00.000000', '2022-01-05T00:00:00.000000'], [81.0,...
+  call 3 (test_seed_reproducibility): value_equal=False dtype_equal=False
+      ret[0]: index dtype datetime64[ns] -> datetime64[us]
+      ret[0]: columns dtype object -> str
+      ret[0]['series_1']: index dtype datetime64[ns] -> datetime64[us]
+      ret[1].ax0.lines: [(['2022-01-01T00:00:00.000000000', '2022-01-02T00:00:00.000000000', '2022-01-03T00:00:00.000000000', '2022-01-04T00:00:00.000000000', '2022-01-05T00:00:00.0000... -> [(['2022-01-01T00:00:00.000000', '2022-01-02T00:00:00.000000', '2022-01-03T00:00:00.000000', '2022-01-04T00:00:00.000000', '2022-01-05T00:00:00.000000'], [81.0,...
+  differing calls: 6 of 8
+===== qwen3_14 BigCodeBench/1046 | undetected=True | resolution_only=False
+  call 0 (test_correct_columns): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 1 (test_date_range): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  call 2 (test_leap_year): value_equal=True dtype_equal=False
+      ret: columns dtype object -> str
+      ret['Employee']: dtype object -> str
+      ret['Date']: dtype datetime64[ns] -> datetime64[us]
+  differing calls: 5 of 5
+END
